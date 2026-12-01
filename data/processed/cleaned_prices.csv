@@ -1,26 +1,75 @@
 product_name,price_raw,price,rating,source,category,scraped_at,brand,rating_filled,has_rating,is_tshirt,is_mens,is_womens,is_printed,is_plain,name_length,word_count,has_premium_keyword,has_cotton,has_fit_type,category_encoded,brand_encoded,brand_frequency
-Max,164,164.0,3.9,Amazon India,womens black tshirt,2026-11-30 02:09:04,Max,3.9,1,1,1,1,0,0,3,1,0,0,0,0,10,2
-CLASSIC TEES,299,299.0,4.0,Amazon India,womens black tshirt,2026-11-30 02:09:04,CLASSIC,4.0,1,1,1,1,0,0,12,2,0,0,0,0,2,1
-TWIN BIRDS,299,299.0,4.2,Amazon India,womens black tshirt,2026-11-30 02:09:04,TWIN,4.2,1,1,1,1,0,0,10,2,0,0,0,0,12,1
-Dream Beauty Fashion,215,215.0,3.7,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-Dream Beauty Fashion,249,249.0,3.9,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,3.9,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-Dream Beauty Fashion,210,210.0,4.0,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-Max,347,347.0,4.0,Amazon India,womens black tshirt,2026-11-30 02:09:04,Max,4.0,1,1,1,1,0,0,3,1,0,0,0,0,10,2
-Van Heusen,449,449.0,4.1,Amazon India,womens black tshirt,2026-11-30 02:09:04,Van Heusen,4.1,1,1,1,1,0,0,10,2,0,0,0,0,13,1
-Dream Beauty Fashion,206,206.0,3.8,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,3.8,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-Dream Beauty Fashion,236,236.0,4.0,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-Dream Beauty Fashion,241,241.0,4.0,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-Jockey,579,579.0,4.2,Amazon India,womens black tshirt,2026-11-30 02:09:04,Jockey,4.2,1,1,1,1,0,0,6,1,0,0,0,0,7,1
-Dream Beauty Fashion,236,236.0,3.8,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,3.8,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-JUNEBERRY,396,396.0,3.9,Amazon India,womens black tshirt,2026-11-30 02:09:04,JUNEBERRY,3.9,1,1,1,1,0,0,9,1,0,0,0,0,6,1
-Dream Beauty Fashion,234,234.0,3.6,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,3.6,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-Enamor,284,284.0,4.3,Amazon India,womens black tshirt,2026-11-30 02:09:04,Enamor,4.3,1,1,1,1,0,0,6,1,0,0,0,0,4,1
-RodZen,318,318.0,3.8,Amazon India,womens black tshirt,2026-11-30 02:09:04,RodZen,3.8,1,1,1,1,0,0,6,1,0,0,0,0,11,1
-Dream Beauty Fashion,200,200.0,3.4,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,3.4,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-Dream Beauty Fashion,259,259.0,3.8,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,3.8,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-Amazon Brand - Symbol,449,449.0,4.2,Amazon India,womens black tshirt,2026-11-30 02:09:04,Amazon,4.2,1,1,1,1,0,0,21,4,0,0,0,0,0,1
-London Hills,348,348.0,3.9,Amazon India,womens black tshirt,2026-11-30 02:09:04,London,3.9,1,1,1,1,0,0,12,2,0,0,0,0,9,1
-Dream Beauty Fashion,220,220.0,3.7,Amazon India,womens black tshirt,2026-11-30 02:09:04,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,0,3,11
-Round Neck T-Shirt Top for Women | Combed Bio-Washed Ring Spun Cotton | Plain | Short Sleeves,369,369.0,4.4,Amazon India,womens black tshirt,2026-11-30 02:09:04,Lee,4.4,1,1,1,1,0,0,93,17,0,1,0,0,8,1
-Green Chili,299,299.0,3.8,Amazon India,womens black tshirt,2026-11-30 02:09:04,Green,3.8,1,1,1,1,0,0,11,2,0,0,0,0,5,1
-BLACK BUDDY,299,299.0,3.6,Amazon India,womens black tshirt,2026-11-30 02:09:04,BLACK,3.6,1,1,1,1,0,0,11,2,0,0,0,0,1,1
+Jockey,579,579.0,4.2,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,0,14,5
+JVX,371,371.0,3.6,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,JVX,3.6,1,1,1,0,0,0,3,1,0,0,0,0,13,1
+Blisstone,299,299.0,3.7,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Blisstone,3.7,1,1,1,0,0,0,9,1,0,0,0,0,6,1
+Jockey,579,579.0,4.2,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,0,14,5
+U.S. POLO ASSN.,587,587.0,3.9,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Polo,3.9,1,1,1,0,0,0,15,3,0,0,0,0,26,3
+Veirdo,399,399.0,3.8,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Veirdo,3.8,1,1,1,0,0,0,6,1,0,0,0,0,30,4
+Men's V Neck Half Sleeve T-Shirt (Pack of 1),299,299.0,3.6,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Lee,3.6,1,1,1,0,0,0,44,9,0,0,0,0,18,11
+Veirdo,499,499.0,4.3,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Veirdo,4.3,1,1,1,0,0,0,6,1,0,0,0,0,30,4
+Veirdo,399,399.0,3.8,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Veirdo,3.8,1,1,1,0,0,0,6,1,0,0,0,0,30,4
+U.S. POLO ASSN.,490,490.0,3.9,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Polo,3.9,1,1,1,0,0,0,15,3,0,0,0,0,26,3
+Jockey,579,579.0,4.2,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,0,14,5
+Men’s V-Neck Full Sleeve T-Shirt | Casual Slim Fit Cotton Blend Tee,299,299.0,3.5,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Lee,3.5,1,1,1,0,0,0,67,12,0,1,1,0,18,11
+JANGOBOY,299,299.0,3.6,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,JANGOBOY,3.6,1,1,1,0,0,0,8,1,0,0,0,0,12,1
+Jockey,599,599.0,4.2,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,0,14,5
+Aventura Outfitters,999,999.0,4.0,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Aventura,4.0,1,1,1,0,0,0,19,2,0,0,0,0,4,1
+Veirdo,399,399.0,3.8,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Veirdo,3.8,1,1,1,0,0,0,6,1,0,0,0,0,30,4
+Van Heusen,598,598.0,4.1,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Van Heusen,4.1,1,1,1,0,0,0,10,2,0,0,0,0,29,2
+Van Heusen,535,535.0,4.1,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Van Heusen,4.1,1,1,1,0,0,0,10,2,0,0,0,0,29,2
+Lymio,469,469.0,3.6,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Lymio,3.6,1,1,1,0,0,0,5,1,0,0,0,0,21,1
+Jockey,599,599.0,4.2,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,0,14,5
+Men’s V-Neck Short Sleeve T-Shirt | Slim Fit Cotton Blend Casual Tee for Everyday Wear,299,299.0,5.0,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Lee,5.0,1,1,1,0,0,0,86,15,0,1,1,0,18,11
+Men's Solid V-Neck T-Shirt | Half Sleeve Casual Regular Fit Tee | Basic Everyday Wear for Men,249,249.0,,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,Lee,3.9,0,1,1,0,0,0,93,17,0,0,1,0,18,11
+London Hills,799,799.0,3.5,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,London,3.5,1,1,1,0,0,0,12,2,0,0,0,0,20,1
+BULLMER,559,559.0,3.5,Amazon India,mens v neck tshirt,2026-12-01 09:31:22,BULLMER,3.5,1,1,1,0,0,0,7,1,0,0,0,0,5,1
+Women's Korean Style 3/4 Sleeve Oversized Button Down|| Workwear Top Shirt for Office & Casual Wear ,485,485.0,3.2,Amazon India,womens casual top,2026-12-01 09:33:45,Lee,3.2,1,0,1,1,0,0,100,16,0,0,1,1,18,11
+Dream Beauty Fashion,241,241.0,3.9,Amazon India,womens casual top,2026-12-01 09:33:45,Dream,3.9,1,0,1,1,0,0,20,3,0,0,0,1,8,3
+"Women Short Sleeve Polo T-Shirts, Lady's Summer Striped Shirt, Collar Neck Casual Tank Tops",387,387.0,4.0,Amazon India,womens casual top,2026-12-01 09:33:45,Polo,4.0,1,0,1,1,0,0,91,14,0,0,0,1,26,3
+RIEKA,695,695.0,4.0,Amazon India,womens casual top,2026-12-01 09:33:45,RIEKA,4.0,1,0,1,1,0,0,5,1,0,0,0,1,27,5
+"Lycra Casual Wear Full Sleeve Top for Women, Top for Girls, Regular Fit",299,299.0,3.7,Amazon India,womens casual top,2026-12-01 09:33:45,Lee,3.7,1,0,1,1,0,0,71,13,0,0,1,1,18,11
+RIEKA,699,699.0,4.0,Amazon India,womens casual top,2026-12-01 09:33:45,RIEKA,4.0,1,0,1,1,0,0,5,1,0,0,0,1,27,5
+AUSK,358,358.0,3.1,Amazon India,womens casual top,2026-12-01 09:33:45,AUSK,3.1,1,0,1,1,0,0,4,1,0,0,0,1,1,1
+Dream Beauty Fashion,210,210.0,4.0,Amazon India,womens casual top,2026-12-01 09:33:45,Dream,4.0,1,0,1,1,0,0,20,3,0,0,0,1,8,3
+"Women's Denim Shirt, Blue, Puff Sleeve, Breeze Top Button Front, Casual Top",499,499.0,3.4,Amazon India,womens casual top,2026-12-01 09:33:45,Lee,3.4,1,0,1,1,0,0,75,12,0,0,0,1,18,11
+Dream Beauty Fashion,230,230.0,4.0,Amazon India,womens casual top,2026-12-01 09:33:45,Dream,4.0,1,0,1,1,0,0,20,3,0,0,0,1,8,3
+LITZO,489,489.0,3.8,Amazon India,womens casual top,2026-12-01 09:33:45,LITZO,3.8,1,0,1,1,0,0,5,1,0,0,0,1,17,2
+CLASSIC TEES,299,299.0,4.0,Amazon India,womens casual top,2026-12-01 09:33:45,CLASSIC,4.0,1,0,1,1,0,0,12,2,0,0,0,1,7,1
+RIEKA,645,645.0,4.1,Amazon India,womens casual top,2026-12-01 09:33:45,RIEKA,4.1,1,0,1,1,0,0,5,1,0,0,0,1,27,5
+Cotton Short Kurti for Women | Full Sleeves Kurti | Ethnic Kurta for Girls | Casual Shirt for Girl |,299,299.0,4.0,Amazon India,womens casual top,2026-12-01 09:33:45,Lee,4.0,1,0,1,1,0,0,100,20,0,1,0,1,18,11
+LITZO,499,499.0,3.6,Amazon India,womens casual top,2026-12-01 09:33:45,LITZO,3.6,1,0,1,1,0,0,5,1,0,0,0,1,17,2
+Arayna,489,489.0,4.2,Amazon India,womens casual top,2026-12-01 09:33:45,Arayna,4.2,1,0,1,1,0,0,6,1,0,0,0,1,3,1
+"Lycra Casual Wear Full Sleeve Top for Women, Top for Girls, Regular Fit",299,299.0,3.7,Amazon India,womens casual top,2026-12-01 09:33:45,Lee,3.7,1,0,1,1,0,0,71,13,0,0,1,1,18,11
+Zilcon,399,399.0,3.9,Amazon India,womens casual top,2026-12-01 09:33:45,Zilcon,3.9,1,0,1,1,0,0,6,1,0,0,0,1,32,1
+Zurity,489,489.0,5.0,Amazon India,womens casual top,2026-12-01 09:33:45,Zurity,5.0,1,0,1,1,0,0,6,1,0,0,0,1,33,1
+GRECIILOOKS,548,548.0,3.8,Amazon India,womens casual top,2026-12-01 09:33:45,GRECIILOOKS,3.8,1,0,1,1,0,0,11,1,0,0,0,1,10,1
+Leriya Fashion,449,449.0,4.0,Amazon India,womens casual top,2026-12-01 09:33:45,Leriya,4.0,1,0,1,1,0,0,14,2,0,0,0,1,19,1
+Pinkmint,199,199.0,4.0,Amazon India,womens casual top,2026-12-01 09:33:45,Pinkmint,4.0,1,0,1,1,0,0,8,1,0,0,0,1,25,2
+RIEKA,645,645.0,4.1,Amazon India,womens casual top,2026-12-01 09:33:45,RIEKA,4.1,1,0,1,1,0,0,5,1,0,0,0,1,27,5
+RIEKA,695,695.0,3.8,Amazon India,womens casual top,2026-12-01 09:33:45,RIEKA,3.8,1,0,1,1,0,0,5,1,0,0,0,1,27,5
+KZULLY,599,599.0,4.8,Amazon India,womens casual top,2026-12-01 09:33:45,KZULLY,4.8,1,0,1,1,0,0,6,1,0,0,0,1,16,1
+Women's Embroidered Kurti with Floral Design,439,439.0,3.7,Amazon India,womens kurti,2026-12-01 09:33:56,Women's,3.7,1,0,1,1,0,0,44,6,0,0,0,2,31,2
+ANNI DESIGNER,519,519.0,3.2,Amazon India,womens kurti,2026-12-01 09:33:56,ANNI,3.2,1,0,1,1,0,0,13,2,1,0,0,2,0,6
+FIRSTRAIN,379,379.0,3.8,Amazon India,womens kurti,2026-12-01 09:33:56,FIRSTRAIN,3.8,1,0,1,1,0,0,9,1,0,0,0,2,9,1
+New Cotton Leaf Printed Casual Straight Kurta for Women | Women Formal Kurti,289,289.0,3.9,Amazon India,womens kurti,2026-12-01 09:33:56,New,3.9,1,0,1,1,0,0,76,13,0,1,0,2,24,2
+New prnitedCotton bhandani Straight Kurta for Women | Women Formal Kurti,399,399.0,3.8,Amazon India,womens kurti,2026-12-01 09:33:56,New,3.8,1,0,1,1,0,0,72,11,0,1,0,2,24,2
+GoSriKi,699,699.0,3.7,Amazon India,womens kurti,2026-12-01 09:33:56,GoSriKi,3.7,1,0,1,1,0,0,7,1,0,0,0,2,11,3
+GoSriKi,652,652.0,3.7,Amazon India,womens kurti,2026-12-01 09:33:56,GoSriKi,3.7,1,0,1,1,0,0,7,1,0,0,0,2,11,3
+ANNI DESIGNER,499,499.0,3.6,Amazon India,womens kurti,2026-12-01 09:33:56,ANNI,3.6,1,0,1,1,0,0,13,2,1,0,0,2,0,6
+ANNI DESIGNER,499,499.0,3.7,Amazon India,womens kurti,2026-12-01 09:33:56,ANNI,3.7,1,0,1,1,0,0,13,2,1,0,0,2,0,6
+GoSriKi,652,652.0,3.7,Amazon India,womens kurti,2026-12-01 09:33:56,GoSriKi,3.7,1,0,1,1,0,0,7,1,0,0,0,2,11,3
+Women's Embroidered Kurti with Floral Design,439,439.0,3.7,Amazon India,womens kurti,2026-12-01 09:33:56,Women's,3.7,1,0,1,1,0,0,44,6,0,0,0,2,31,2
+Women's Short Kurti for Women |Floral Printed Kurti | Full Sleeve Casual Kurti Top | Stylish Ethnic ,289,289.0,5.0,Amazon India,womens kurti,2026-12-01 09:33:56,Lee,5.0,1,0,1,1,0,0,100,17,0,0,0,2,18,11
+KLOSIA,799,799.0,4.1,Amazon India,womens kurti,2026-12-01 09:33:56,KLOSIA,4.1,1,0,1,1,0,0,6,1,0,0,0,2,15,3
+Amayra,897,897.0,4.2,Amazon India,womens kurti,2026-12-01 09:33:56,Amayra,4.2,1,0,1,1,0,0,6,1,0,0,0,2,2,1
+StyleScope,499,499.0,4.1,Amazon India,womens kurti,2026-12-01 09:33:56,StyleScope,4.1,1,0,1,1,0,0,10,1,0,0,0,2,28,2
+StyleScope,499,499.0,4.1,Amazon India,womens kurti,2026-12-01 09:33:56,StyleScope,4.1,1,0,1,1,0,0,10,1,0,0,0,2,28,2
+Nermosa,799,799.0,4.2,Amazon India,womens kurti,2026-12-01 09:33:56,Nermosa,4.2,1,0,1,1,0,0,7,1,0,0,0,2,23,1
+ANNI DESIGNER,399,399.0,3.1,Amazon India,womens kurti,2026-12-01 09:33:56,ANNI,3.1,1,0,1,1,0,0,13,2,1,0,0,2,0,6
+ANNI DESIGNER,409,409.0,4.3,Amazon India,womens kurti,2026-12-01 09:33:56,ANNI,4.3,1,0,1,1,0,0,13,2,1,0,0,2,0,6
+ANNI DESIGNER,480,480.0,3.9,Amazon India,womens kurti,2026-12-01 09:33:56,ANNI,3.9,1,0,1,1,0,0,13,2,1,0,0,2,0,6
+MS VHCK ENTERPRISE,249,249.0,3.8,Amazon India,womens kurti,2026-12-01 09:33:56,MS,3.8,1,0,1,1,0,0,18,3,0,0,0,2,22,1
+Woman Pure Cotton Cream Floral Printed Straight Kurta| Mandarin Collar Neck | Long Sleeves Knee Leng,489,489.0,4.1,Amazon India,womens kurti,2026-12-01 09:33:56,Lee,4.1,1,0,1,1,0,0,100,16,0,1,0,2,18,11
+KLOSIA,699,699.0,4.1,Amazon India,womens kurti,2026-12-01 09:33:56,KLOSIA,4.1,1,0,1,1,0,0,6,1,0,0,0,2,15,3
+KLOSIA,799,799.0,3.7,Amazon India,womens kurti,2026-12-01 09:33:56,KLOSIA,3.7,1,0,1,1,0,0,6,1,0,0,0,2,15,3
+Pinkmint,199,199.0,3.8,Amazon India,womens kurti,2026-12-01 09:33:56,Pinkmint,3.8,1,0,1,1,0,0,8,1,0,0,0,2,25,2
