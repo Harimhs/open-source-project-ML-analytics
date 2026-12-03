@@ -1,19 +1,5 @@
 [
   {
-    "timestamp": "2026-10-19T23:56:47.897978",
-    "total_products": 25,
-    "avg_price": 827.16,
-    "price_std": 310.04148647130006,
-    "categories": 1,
-    "brands": 13,
-    "model_name": "Lasso (L1)",
-    "drift_detected": true,
-    "alerts": [
-      "\u26a0\ufe0f Average price changed by 70.8%",
-      "\u26a0\ufe0f Product count changed by 66.2%"
-    ]
-  },
-  {
     "timestamp": "2026-10-20T23:21:32.280554",
     "total_products": 75,
     "avg_price": 420.06666666666666,
@@ -394,6 +380,20 @@
     "alerts": [
       "\u26a0\ufe0f Average price changed by 63.8%",
       "\u26a0\ufe0f Product count changed by 196.0%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T20:43:12.722924",
+    "total_products": 25,
+    "avg_price": 406.44,
+    "price_std": 174.89641696348917,
+    "categories": 1,
+    "brands": 13,
+    "model_name": "Random Forest (Small)",
+    "drift_detected": true,
+    "alerts": [
+      "\u26a0\ufe0f Average price changed by 16.2%",
+      "\u26a0\ufe0f Product count changed by 66.2%"
     ]
   }
 ]
