@@ -1,26 +1,821 @@
 product_name,price_raw,price,rating,source,category,scraped_at,brand,rating_filled,has_rating,is_tshirt,is_mens,is_womens,is_printed,is_plain,name_length,word_count,has_premium_keyword,has_cotton,has_fit_type,category_encoded,brand_encoded,brand_frequency
-RIEKA,657.0,657.0,4.0,Amazon India,womens casual top,2026-12-03 20:42:47,RIEKA,4.0,1,0,1,1,0,0,5,1,0,0,0,0,9,5
-RIEKA,657.0,657.0,4.0,Amazon India,womens casual top,2026-12-03 20:42:47,RIEKA,4.0,1,0,1,1,0,0,5,1,0,0,0,0,9,5
-Dream Beauty Fashion,219.0,219.0,3.9,Amazon India,womens casual top,2026-12-03 20:42:47,Dream,3.9,1,0,1,1,0,0,20,3,0,0,0,0,3,7
-RIEKA,657.0,657.0,3.8,Amazon India,womens casual top,2026-12-03 20:42:47,RIEKA,3.8,1,0,1,1,0,0,5,1,0,0,0,0,9,5
-TADKEE,473.0,473.0,3.2,Amazon India,womens casual top,2026-12-03 20:42:47,TADKEE,3.2,1,0,1,1,0,0,6,1,0,0,0,0,11,1
-LITZO,459.0,459.0,3.6,Amazon India,womens casual top,2026-12-03 20:42:47,LITZO,3.6,1,0,1,1,0,0,5,1,0,0,0,0,6,2
-Gufrina,422.0,422.0,3.4,Amazon India,womens casual top,2026-12-03 20:42:47,Gufrina,3.4,1,0,1,1,0,0,7,1,0,0,0,0,5,1
-TAGDO,629.0,629.0,3.4,Amazon India,womens casual top,2026-12-03 20:42:47,TAGDO,3.4,1,0,1,1,0,0,5,1,0,0,0,0,12,1
-Dream Beauty Fashion,214.0,214.0,4.0,Amazon India,womens casual top,2026-12-03 20:42:47,Dream,4.0,1,0,1,1,0,0,20,3,0,0,0,0,3,7
-Dream Beauty Fashion,199.0,199.0,4.0,Amazon India,womens casual top,2026-12-03 20:42:47,Dream,4.0,1,0,1,1,0,0,20,3,0,0,0,0,3,7
-Women Maroon Floral Embroidered Rayon Tunic Top | Thread Work Round Neck 3/4 Sleeve Short Ethnic Top,599.0,599.0,4.1,Amazon India,womens casual top,2026-12-03 20:42:47,Lee,4.1,1,0,1,1,0,0,100,17,0,0,0,0,7,1
-RIEKA,600.0,600.0,4.1,Amazon India,womens casual top,2026-12-03 20:42:47,RIEKA,4.1,1,0,1,1,0,0,5,1,0,0,0,0,9,5
-RIEKA,657.0,657.0,3.8,Amazon India,womens casual top,2026-12-03 20:42:47,RIEKA,3.8,1,0,1,1,0,0,5,1,0,0,0,0,9,5
-Generic,320.0,320.0,3.0,Amazon India,womens casual top,2026-12-03 20:42:47,Generic,3.0,1,0,1,1,0,0,7,1,0,0,0,0,4,2
-Pinkmint,189.0,189.0,3.8,Amazon India,womens casual top,2026-12-03 20:42:47,Pinkmint,3.8,1,0,1,1,0,0,8,1,0,0,0,0,8,1
-Bollyclues,320.0,320.0,3.8,Amazon India,womens casual top,2026-12-03 20:42:47,Bollyclues,3.8,1,0,1,1,0,0,10,1,0,0,0,0,2,1
-BLACK BUDDY,299.0,299.0,3.5,Amazon India,womens casual top,2026-12-03 20:42:47,BLACK,3.5,1,0,1,1,0,0,11,2,0,0,0,0,1,1
-SheWill,364.0,364.0,3.4,Amazon India,womens casual top,2026-12-03 20:42:47,SheWill,3.4,1,0,1,1,0,0,7,1,0,0,0,0,10,1
-LITZO,429.0,429.0,3.6,Amazon India,womens casual top,2026-12-03 20:42:47,LITZO,3.6,1,0,1,1,0,0,5,1,0,0,0,0,6,2
-Dream Beauty Fashion,222.0,222.0,4.0,Amazon India,womens casual top,2026-12-03 20:42:47,Dream,4.0,1,0,1,1,0,0,20,3,0,0,0,0,3,7
-Dream Beauty Fashion,214.0,214.0,4.0,Amazon India,womens casual top,2026-12-03 20:42:47,Dream,4.0,1,0,1,1,0,0,20,3,0,0,0,0,3,7
-Dream Beauty Fashion,219.0,219.0,3.9,Amazon India,womens casual top,2026-12-03 20:42:47,Dream,3.9,1,0,1,1,0,0,20,3,0,0,0,0,3,7
-Generic,419.0,419.0,4.1,Amazon India,womens casual top,2026-12-03 20:42:47,Generic,4.1,1,0,1,1,0,0,7,1,0,0,0,0,4,2
-Aahwan,520.0,520.0,3.8,Amazon India,womens casual top,2026-12-03 20:42:47,Aahwan,3.8,1,0,1,1,0,0,6,1,0,0,0,0,0,1
-Dream Beauty Fashion,204.0,204.0,3.7,Amazon India,womens casual top,2026-12-03 20:42:47,Dream,3.7,1,0,1,1,0,0,20,3,0,0,0,0,3,7
+Max,199,199.0,4.0,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Max,4.0,1,1,1,0,0,1,3,1,0,0,0,8,87,29
+Sleepynuts,999,999.0,3.8,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Lee,3.8,1,1,1,0,0,1,10,1,0,0,0,8,76,67
+Leriya Fashion,645,645.0,3.8,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Leriya,3.8,1,1,1,0,0,1,14,2,0,0,0,8,77,7
+Levi's,389,389.0,4.0,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Levi,4.0,1,1,1,0,0,1,6,1,0,0,0,8,78,15
+Men's Solid Cotton T-Shirt Pack of 3 | Breathable Round Neck Combo | Half Sleeve | Solid-Regular Fit,799,799.0,4.3,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Lee,4.3,1,1,1,0,0,1,100,18,0,1,1,8,76,67
+London Hills,499,499.0,3.8,Amazon India,mens plain tshirt,2026-12-05 02:36:09,London,3.8,1,1,1,0,0,1,12,2,0,0,0,8,79,31
+"Men's Round Neck Plain T-Shirt, Pack of 2, Black and White, Half Sleeves, Casual Wear",293.,293.0,,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Lee,3.9,0,1,1,0,0,1,85,15,0,0,0,8,76,67
+Sleepynuts,999,999.0,3.8,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Lee,3.8,1,1,1,0,0,1,10,1,0,0,0,8,76,67
+Max,199,199.0,4.0,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Max,4.0,1,1,1,0,0,1,3,1,0,0,0,8,87,29
+"Oversized T-Shirt for Men and Women, Black, White, and Charcoal Grey Colour, Cotton, Drop Shoulder B",284,284.0,3.1,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Oversized,3.1,1,1,1,0,0,1,100,16,0,1,1,8,98,3
+Sleepynuts,999,999.0,3.8,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Lee,3.8,1,1,1,0,0,1,10,1,0,0,0,8,76,67
+Levi's,389,389.0,4.0,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Levi,4.0,1,1,1,0,0,1,6,1,0,0,0,8,78,15
+London Hills,399,399.0,3.7,Amazon India,mens plain tshirt,2026-12-05 02:36:09,London,3.7,1,1,1,0,0,1,12,2,0,0,0,8,79,31
+LEOTUDE,289,289.0,3.7,Amazon India,mens plain tshirt,2026-12-05 02:36:09,LEOTUDE,3.7,1,1,1,0,0,1,7,1,0,0,0,8,73,43
+Allen Solly,491,491.0,4.1,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Allen,4.1,1,1,1,0,0,1,11,2,0,0,0,8,10,25
+Jockey,579,579.0,4.2,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Jockey,4.2,1,1,1,0,0,1,6,1,0,0,0,8,63,18
+Van Heusen,371,371.0,4.0,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Van Heusen,4.0,1,1,1,0,0,1,10,2,0,0,0,8,135,25
+BULLMER,539,539.0,3.5,Amazon India,mens plain tshirt,2026-12-05 02:36:09,BULLMER,3.5,1,1,1,0,0,1,7,1,0,0,0,8,16,10
+XYXX,386,386.0,3.9,Amazon India,mens plain tshirt,2026-12-05 02:36:09,XYXX,3.9,1,1,1,0,0,1,4,1,0,0,0,8,145,2
+boffi ...,288,288.0,3.5,Amazon India,mens plain tshirt,2026-12-05 02:36:09,boffi,3.5,1,1,1,0,0,1,9,2,0,0,0,8,149,7
+Veirdo,948,948.0,4.0,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Veirdo,4.0,1,1,1,0,0,1,6,1,0,0,0,8,136,15
+Van Heusen,482,482.0,4.0,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Van Heusen,4.0,1,1,1,0,0,1,10,2,0,0,0,8,135,25
+CHKOKKO,374,374.0,3.7,Amazon India,mens plain tshirt,2026-12-05 02:36:09,CHKOKKO,3.7,1,1,1,0,0,1,7,1,0,0,0,8,26,3
+Van Heusen,377,377.0,4.0,Amazon India,mens plain tshirt,2026-12-05 02:36:09,Van Heusen,4.0,1,1,1,0,0,1,10,2,0,0,0,8,135,25
+LEOTUDE,329,329.0,3.9,Amazon India,mens plain tshirt,2026-12-05 02:36:09,LEOTUDE,3.9,1,1,1,0,0,1,7,1,0,0,0,8,73,43
+boffi ...,313,313.0,3.5,Amazon India,mens printed tshirt,2026-12-05 02:36:20,boffi,3.5,1,1,1,0,1,0,9,2,0,0,0,11,149,7
+BULLMER,549,549.0,3.5,Amazon India,mens printed tshirt,2026-12-05 02:36:20,BULLMER,3.5,1,1,1,0,1,0,7,1,0,0,0,11,16,10
+LEOTUDE,329,329.0,3.9,Amazon India,mens printed tshirt,2026-12-05 02:36:20,LEOTUDE,3.9,1,1,1,0,1,0,7,1,0,0,0,11,73,43
+Imsa Moda,299,299.0,3.6,Amazon India,mens printed tshirt,2026-12-05 02:36:20,Imsa,3.6,1,1,1,0,1,0,9,2,0,0,0,11,53,7
+Van Heusen,479,479.0,4.1,Amazon India,mens printed tshirt,2026-12-05 02:36:20,Van Heusen,4.1,1,1,1,0,1,0,10,2,0,0,0,11,135,25
+LEOTUDE,299,299.0,3.9,Amazon India,mens printed tshirt,2026-12-05 02:36:20,LEOTUDE,3.9,1,1,1,0,1,0,7,1,0,0,0,11,73,43
+LEOTUDE,759,759.0,4.0,Amazon India,mens printed tshirt,2026-12-05 02:36:20,LEOTUDE,4.0,1,1,1,0,1,0,7,1,0,0,0,11,73,43
+Veirdo,699,699.0,4.3,Amazon India,mens printed tshirt,2026-12-05 02:36:20,Veirdo,4.3,1,1,1,0,1,0,6,1,0,0,0,11,136,15
+LEOTUDE,384,384.0,4.1,Amazon India,mens printed tshirt,2026-12-05 02:36:20,LEOTUDE,4.1,1,1,1,0,1,0,7,1,0,0,0,11,73,43
+Veirdo,449,449.0,4.3,Amazon India,mens printed tshirt,2026-12-05 02:36:20,Veirdo,4.3,1,1,1,0,1,0,6,1,0,0,0,11,136,15
+LEOTUDE,377,377.0,3.7,Amazon India,mens printed tshirt,2026-12-05 02:36:20,LEOTUDE,3.7,1,1,1,0,1,0,7,1,0,0,0,11,73,43
+LEOTUDE,384,384.0,3.9,Amazon India,mens printed tshirt,2026-12-05 02:36:20,LEOTUDE,3.9,1,1,1,0,1,0,7,1,0,0,0,11,73,43
+LEOTUDE,331,331.0,3.7,Amazon India,mens printed tshirt,2026-12-05 02:36:20,LEOTUDE,3.7,1,1,1,0,1,0,7,1,0,0,0,11,73,43
+BULLMER,449,449.0,3.5,Amazon India,mens printed tshirt,2026-12-05 02:36:20,BULLMER,3.5,1,1,1,0,1,0,7,1,0,0,0,11,16,10
+THALASI,424,424.0,3.6,Amazon India,mens printed tshirt,2026-12-05 02:36:20,THALASI,3.6,1,1,1,0,1,0,7,1,0,0,0,11,124,2
+U.S. POLO ASSN.,"1,165",1165.0,4.3,Amazon India,mens printed tshirt,2026-12-05 02:36:20,Polo,4.3,1,1,1,0,1,0,15,3,0,0,0,11,105,23
+Veirdo,404,404.0,4.0,Amazon India,mens printed tshirt,2026-12-05 02:36:20,Veirdo,4.0,1,1,1,0,1,0,6,1,0,0,0,11,136,15
+Van Heusen,549,549.0,4.0,Amazon India,mens printed tshirt,2026-12-05 02:36:20,Van Heusen,4.0,1,1,1,0,1,0,10,2,0,0,0,11,135,25
+BULLMER,329,329.0,3.6,Amazon India,mens printed tshirt,2026-12-05 02:36:20,BULLMER,3.6,1,1,1,0,1,0,7,1,0,0,0,11,16,10
+XENOVAURBAN,"1,043",1043.0,4.4,Amazon India,mens printed tshirt,2026-12-05 02:36:20,Urban,4.4,1,1,1,0,1,0,11,1,0,0,0,11,134,13
+XENOVAURBAN,"1,090",1090.0,4.0,Amazon India,mens printed tshirt,2026-12-05 02:36:20,Urban,4.0,1,1,1,0,1,0,11,1,0,0,0,11,134,13
+LEOTUDE,474,474.0,3.9,Amazon India,mens printed tshirt,2026-12-05 02:36:20,LEOTUDE,3.9,1,1,1,0,1,0,7,1,0,0,0,11,73,43
+Graphic Printed Drop Shoulder T-Shirt for Men's,402,402.0,4.6,Amazon India,mens printed tshirt,2026-12-05 02:36:20,Graphic,4.6,1,1,1,0,1,0,47,7,0,0,0,11,49,1
+NOBERO,399,399.0,3.8,Amazon India,mens printed tshirt,2026-12-05 02:36:20,NOBERO,3.8,1,1,1,0,1,0,6,1,0,0,0,11,92,7
+boffi ...,313,313.0,3.5,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,boffi,3.5,1,1,1,0,1,0,9,2,0,0,0,5,149,7
+AUSK,399,399.0,3.9,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,AUSK,3.9,1,1,1,0,1,0,4,1,0,0,0,5,4,17
+Imsa Moda,299,299.0,3.6,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,Imsa,3.6,1,1,1,0,1,0,9,2,0,0,0,5,53,7
+boffi ...,331,331.0,3.5,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,boffi,3.5,1,1,1,0,1,0,9,2,0,0,0,5,149,7
+LEOTUDE,299,299.0,4.1,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,LEOTUDE,4.1,1,1,1,0,1,0,7,1,0,0,0,5,73,43
+Veirdo,629,629.0,3.7,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,Veirdo,3.7,1,1,1,0,1,0,6,1,0,0,0,5,136,15
+Veirdo,379,379.0,3.9,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,Veirdo,3.9,1,1,1,0,1,0,6,1,0,0,0,5,136,15
+LEOTUDE,329,329.0,3.9,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,LEOTUDE,3.9,1,1,1,0,1,0,7,1,0,0,0,5,73,43
+Max,169,169.0,4.0,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,Max,4.0,1,1,1,0,1,0,3,1,0,0,0,5,87,29
+Van Heusen,279,279.0,4.1,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,Van Heusen,4.1,1,1,1,0,1,0,10,2,0,0,0,5,135,25
+LEOTUDE,299,299.0,4.1,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,LEOTUDE,4.1,1,1,1,0,1,0,7,1,0,0,0,5,73,43
+XENOVAURBAN,539,539.0,4.4,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,Urban,4.4,1,1,1,0,1,0,11,1,0,0,0,5,134,13
+XENOVAURBAN,539,539.0,4.0,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,Urban,4.0,1,1,1,0,1,0,11,1,0,0,0,5,134,13
+NOBERO,546,546.0,3.9,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,NOBERO,3.9,1,1,1,0,1,0,6,1,0,0,0,5,92,7
+LEOTUDE,329,329.0,3.9,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,LEOTUDE,3.9,1,1,1,0,1,0,7,1,0,0,0,5,73,43
+Bewakoof,662,662.0,4.2,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,Bewakoof,4.2,1,1,1,0,1,0,8,1,0,0,0,5,19,6
+The Souled Store,699,699.0,4.1,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,The,4.1,1,1,1,0,1,0,16,3,0,0,0,5,129,7
+LEOTUDE,759,759.0,4.0,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,LEOTUDE,4.0,1,1,1,0,1,0,7,1,0,0,0,5,73,43
+LEOTUDE,799,799.0,4.1,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,LEOTUDE,4.1,1,1,1,0,1,0,7,1,0,0,0,5,73,43
+JUST START,299,299.0,5.0,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,JUST,5.0,1,1,1,0,1,0,10,2,0,0,0,5,59,1
+AUSK,358,358.0,3.9,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,AUSK,3.9,1,1,1,0,1,0,4,1,0,0,0,5,4,17
+Bewakoof,576,576.0,4.3,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,Bewakoof,4.3,1,1,1,0,1,0,8,1,0,0,0,5,19,6
+LEOTUDE,349,349.0,3.9,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,LEOTUDE,3.9,1,1,1,0,1,0,7,1,0,0,0,5,73,43
+Bewakoof,456,456.0,4.1,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,Bewakoof,4.1,1,1,1,0,1,0,8,1,0,0,0,5,19,6
+AUSK,499,499.0,3.6,Amazon India,mens graphic tshirt,2026-12-05 02:36:34,AUSK,3.6,1,1,1,0,1,0,4,1,0,0,0,5,4,17
+BULLMER,549,549.0,3.5,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,BULLMER,3.5,1,1,1,0,0,0,7,1,0,0,0,12,16,10
+Max,199,199.0,4.0,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Max,4.0,1,1,1,0,0,0,3,1,0,0,0,12,87,29
+BULLMER,549,549.0,3.5,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,BULLMER,3.5,1,1,1,0,0,0,7,1,0,0,0,12,16,10
+London Hills,299,299.0,3.4,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,London,3.4,1,1,1,0,0,0,12,2,0,0,0,12,79,31
+London Hills,499,499.0,3.8,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,London,3.8,1,1,1,0,0,0,12,2,0,0,0,12,79,31
+Levi's,389,389.0,4.0,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Levi,4.0,1,1,1,0,0,0,6,1,0,0,0,12,78,15
+Max,199,199.0,4.0,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Max,4.0,1,1,1,0,0,0,3,1,0,0,0,12,87,29
+AUSK,279,279.0,3.4,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,AUSK,3.4,1,1,1,0,0,0,4,1,0,0,0,12,4,17
+Levi's,389,389.0,4.0,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Levi,4.0,1,1,1,0,0,0,6,1,0,0,0,12,78,15
+LEOTUDE,299,299.0,3.9,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,LEOTUDE,3.9,1,1,1,0,0,0,7,1,0,0,0,12,73,43
+Van Heusen,279,279.0,4.1,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Van Heusen,4.1,1,1,1,0,0,0,10,2,0,0,0,12,135,25
+Sleepynuts,999,999.0,3.8,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Lee,3.8,1,1,1,0,0,0,10,1,0,0,0,12,76,67
+Van Heusen,371,371.0,4.0,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,12,135,25
+Lux Cozi,284,284.0,4.0,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Lux,4.0,1,1,1,0,0,0,8,2,0,0,0,12,82,9
+JACK & JONES,360,360.0,3.7,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Jack,3.7,1,1,1,0,0,0,12,3,0,0,0,12,61,3
+U.S. POLO ASSN.,464,464.0,4.0,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Polo,4.0,1,1,1,0,0,0,15,3,0,0,0,12,105,23
+Lymio,369,369.0,4.4,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Lymio,4.4,1,1,1,0,0,0,5,1,0,0,0,12,83,11
+Men's Solid Cotton T-Shirt Pack of 3 | Breathable Round Neck Combo | Half Sleeve | Solid-Regular Fit,751,751.0,4.3,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Lee,4.3,1,1,1,0,0,0,100,18,0,1,1,12,76,67
+Van Heusen,509,509.0,4.1,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Van Heusen,4.1,1,1,1,0,0,0,10,2,0,0,0,12,135,25
+London Hills,399,399.0,3.7,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,London,3.7,1,1,1,0,0,0,12,2,0,0,0,12,79,31
+London Hills,899,899.0,3.9,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,London,3.9,1,1,1,0,0,0,12,2,0,0,0,12,79,31
+XENOVAURBAN,"1,090",1090.0,4.2,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Urban,4.2,1,1,1,0,0,0,11,1,0,0,0,12,134,13
+U.S. POLO ASSN.,643,643.0,3.8,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Polo,3.8,1,1,1,0,0,0,15,3,0,0,0,12,105,23
+Van Heusen,466,466.0,4.0,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,12,135,25
+U.S. POLO ASSN.,440,440.0,3.8,Amazon India,mens round neck tshirt,2026-12-05 02:36:44,Polo,3.8,1,1,1,0,0,0,15,3,0,0,0,12,105,23
+Allen Solly,491,491.0,4.1,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,9,10,25
+Louis Philippe,734,734.0,4.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Louis,4.0,1,1,1,0,0,0,14,2,0,0,0,9,81,8
+Noble Monk,300,300.0,3.6,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Noble,3.6,1,1,1,0,0,0,10,2,0,0,0,9,96,4
+Allen Solly,529,529.0,4.1,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,9,10,25
+QNIM,348,348.0,3.5,Amazon India,mens polo tshirt,2026-12-05 02:36:54,QNIM,3.5,1,1,1,0,0,0,4,1,0,0,0,9,107,3
+Leriya Fashion,492,492.0,4.7,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Leriya,4.7,1,1,1,0,0,0,14,2,0,0,0,9,77,7
+Max,305,305.0,4.1,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Max,4.1,1,1,1,0,0,0,3,1,0,0,0,9,87,29
+Leriya Fashion,549,549.0,5.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Leriya,5.0,1,1,1,0,0,0,14,2,0,0,0,9,77,7
+Peter England,449,449.0,4.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Peter,4.0,1,1,1,0,0,0,13,2,0,0,0,9,102,12
+Van Heusen,564,564.0,4.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,9,135,25
+Amazon Brand - Symbol,369,369.0,3.9,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Amazon,3.9,1,1,1,0,0,0,21,4,0,0,0,9,12,19
+Max,355,355.0,4.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Max,4.0,1,1,1,0,0,0,3,1,0,0,0,9,87,29
+Lux Cozi,374,374.0,3.9,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Lux,3.9,1,1,1,0,0,0,8,2,0,0,0,9,82,9
+Lux Cozi,319,319.0,3.8,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Lux,3.8,1,1,1,0,0,0,8,2,0,0,0,9,82,9
+London Hills,399,399.0,3.9,Amazon India,mens polo tshirt,2026-12-05 02:36:54,London,3.9,1,1,1,0,0,0,12,2,0,0,0,9,79,31
+Peter England,599,599.0,4.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Peter,4.0,1,1,1,0,0,0,13,2,0,0,0,9,102,12
+Van Heusen,599,599.0,4.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,9,135,25
+Van Heusen,552,552.0,4.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,9,135,25
+Max,314,314.0,3.9,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Max,3.9,1,1,1,0,0,0,3,1,0,0,0,9,87,29
+U.S. POLO ASSN.,764,764.0,4.1,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Polo,4.1,1,1,1,0,0,0,15,3,0,0,0,9,105,23
+Peter England,598,598.0,4.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Peter,4.0,1,1,1,0,0,0,13,2,0,0,0,9,102,12
+Peter England,699,699.0,4.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Peter,4.0,1,1,1,0,0,0,13,2,0,0,0,9,102,12
+U.S. POLO ASSN.,953,953.0,4.0,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Polo,4.0,1,1,1,0,0,0,15,3,0,0,0,9,105,23
+Lymio,399,399.0,3.8,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Lymio,3.8,1,1,1,0,0,0,5,1,0,0,0,9,83,11
+TAGAS,459,459.0,3.8,Amazon India,mens polo tshirt,2026-12-05 02:36:54,Tagas,3.8,1,1,1,0,0,0,5,1,0,0,0,9,128,24
+Jockey,579,579.0,4.2,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,16,63,18
+Veirdo,359,359.0,3.8,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Veirdo,3.8,1,1,1,0,0,0,6,1,0,0,0,16,136,15
+Jockey,579,579.0,4.2,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,16,63,18
+Veirdo,359,359.0,3.8,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Veirdo,3.8,1,1,1,0,0,0,6,1,0,0,0,16,136,15
+"Men's Polycotton V Neck T-Shirt Soft Breathable Fabric, Casual Half Sleeve Solid Tee, Slim Fit Styli",299,299.0,2.6,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Lee,2.6,1,1,1,0,0,0,100,16,0,1,1,16,76,67
+Men's V Neck Half Sleeve T-Shirt (Pack of 1),299,299.0,3.6,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Lee,3.6,1,1,1,0,0,0,44,9,0,0,0,16,76,67
+Blisstone,299,299.0,3.7,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Blisstone,3.7,1,1,1,0,0,0,9,1,0,0,0,16,21,1
+Men's V Neck Half Sleeve T-Shirt (Pack of 1),299,299.0,3.6,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Lee,3.6,1,1,1,0,0,0,44,9,0,0,0,16,76,67
+Jockey,599,599.0,4.2,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,16,63,18
+Veirdo,499,499.0,4.4,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Veirdo,4.4,1,1,1,0,0,0,6,1,0,0,0,16,136,15
+Lymio,409,409.0,3.6,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Lymio,3.6,1,1,1,0,0,0,5,1,0,0,0,16,83,11
+Aventura Outfitters,999,999.0,4.0,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Aventura,4.0,1,1,1,0,0,0,19,2,0,0,0,16,13,1
+Jockey,579,579.0,4.2,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,16,63,18
+London Hills,999,999.0,3.5,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,London,3.5,1,1,1,0,0,0,12,2,0,0,0,16,79,31
+U.S. POLO ASSN.,426,426.0,3.9,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Polo,3.9,1,1,1,0,0,0,15,3,0,0,0,16,105,23
+U.S. POLO ASSN.,454,454.0,3.9,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Polo,3.9,1,1,1,0,0,0,15,3,0,0,0,16,105,23
+Men's Solid V-Neck T-Shirt | Half Sleeve Casual Regular Fit Tee | Basic Everyday Wear for Men,249,249.0,,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Lee,3.9,0,1,1,0,0,0,93,17,0,0,1,16,76,67
+JANGOBOY,299,299.0,3.6,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,JANGOBOY,3.6,1,1,1,0,0,0,8,1,0,0,0,16,56,1
+ADRO,847,847.0,3.8,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,ADRO,3.8,1,1,1,0,0,0,4,1,0,0,0,16,1,1
+Amazon Brand - Symbol,799,799.0,4.1,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Amazon,4.1,1,1,1,0,0,0,21,4,0,0,0,16,12,19
+U.S. POLO ASSN.,461,461.0,3.9,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Polo,3.9,1,1,1,0,0,0,15,3,0,0,0,16,105,23
+Men’s V-Neck Full Sleeve T-Shirt | Casual Slim Fit Cotton Blend Tee,299,299.0,3.5,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Lee,3.5,1,1,1,0,0,0,67,12,0,1,1,16,76,67
+Men’s V-Neck Short Sleeve T-Shirt | Slim Fit Cotton Blend Casual Tee for Everyday Wear,299,299.0,5.0,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Lee,5.0,1,1,1,0,0,0,86,15,0,1,1,16,76,67
+Van Heusen,335,335.0,4.1,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Van Heusen,4.1,1,1,1,0,0,0,10,2,0,0,0,16,135,25
+Jockey,609,609.0,4.2,Amazon India,mens v neck tshirt,2026-12-05 02:37:06,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,16,63,18
+LEOTUDE,299,299.0,3.9,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,3.9,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+boffi ...,313,313.0,3.5,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,boffi,3.5,1,1,1,0,0,0,9,2,0,0,0,7,149,7
+AUSK,499,499.0,3.4,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,AUSK,3.4,1,1,1,0,0,0,4,1,0,0,0,7,4,17
+boffi ...,331,331.0,3.5,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,boffi,3.5,1,1,1,0,0,0,9,2,0,0,0,7,149,7
+BULLMER,619,619.0,5.0,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,BULLMER,5.0,1,1,1,0,0,0,7,1,0,0,0,7,16,10
+Leriya Fashion,359,359.0,4.0,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,Leriya,4.0,1,1,1,0,0,0,14,2,0,0,0,7,77,7
+Veirdo,948,948.0,4.0,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,Veirdo,4.0,1,1,1,0,0,0,6,1,0,0,0,7,136,15
+CHKOKKO,374,374.0,3.7,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,CHKOKKO,3.7,1,1,1,0,0,0,7,1,0,0,0,7,26,3
+AUSK,330,330.0,3.4,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,AUSK,3.4,1,1,1,0,0,0,4,1,0,0,0,7,4,17
+LEOTUDE,299,299.0,3.9,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,3.9,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+LEOTUDE,299,299.0,4.1,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,4.1,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+LEOTUDE,549,549.0,3.9,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,3.9,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+LEOTUDE,799,799.0,3.8,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,3.8,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+THALASI,469,469.0,3.6,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,THALASI,3.6,1,1,1,0,0,0,7,1,0,0,0,7,124,2
+"Oversized T Shirt for Men Gym, Gym T Shirts for Men Workout Oversized, Cotton Blend, Color Blocked (",297,297.0,2.9,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,Oversized,2.9,1,1,1,0,0,0,100,18,0,1,1,7,98,3
+LEOTUDE,989,989.0,3.8,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,3.8,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+Veirdo,359,359.0,3.8,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,Veirdo,3.8,1,1,1,0,0,0,6,1,0,0,0,7,136,15
+Imsa Moda,299,299.0,3.6,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,Imsa,3.6,1,1,1,0,0,0,9,2,0,0,0,7,53,7
+LEOTUDE,299,299.0,4.1,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,4.1,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+LEOTUDE,329,329.0,3.8,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,3.8,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+LEOTUDE,377,377.0,3.7,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,3.7,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+LEOTUDE,799,799.0,3.8,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,3.8,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+Veirdo,449,449.0,4.3,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,Veirdo,4.3,1,1,1,0,0,0,6,1,0,0,0,7,136,15
+LEOTUDE,299,299.0,4.0,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,LEOTUDE,4.0,1,1,1,0,0,0,7,1,0,0,0,7,73,43
+boffi ...,333,333.0,3.5,Amazon India,mens oversized tshirt,2026-12-05 02:37:18,boffi,3.5,1,1,1,0,0,0,9,2,0,0,0,7,149,7
+Noble Monk,300,300.0,3.6,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Noble,3.6,1,1,1,0,0,0,10,2,0,0,0,4,96,4
+Men's Waffle Textured Henley Neck T-Shirt || Full Sleeve Cotton Blend with Button Placket T Shirt ||,399,399.0,1.8,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Lee,1.8,1,1,1,0,0,0,100,17,0,1,0,4,76,67
+JUGULAR,279,279.0,3.9,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,JUGULAR,3.9,1,1,1,0,0,0,7,1,0,0,0,4,57,1
+JVX,404,404.0,3.6,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,JVX,3.6,1,1,1,0,0,0,3,1,0,0,0,4,60,6
+London Hills,276,276.0,3.6,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,London,3.6,1,1,1,0,0,0,12,2,0,0,0,4,79,31
+O3e,365,365.0,4.4,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,O3e,4.4,1,1,1,0,0,0,3,1,0,0,0,4,97,4
+LAZYCHUNKS,410,410.0,4.0,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,LAZYCHUNKS,4.0,1,1,1,0,0,0,10,1,0,0,0,4,72,2
+Jump Cuts,301,301.0,3.5,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Jump,3.5,1,1,1,0,0,0,9,2,0,0,0,4,65,1
+LEOTUDE,349,349.0,3.6,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,LEOTUDE,3.6,1,1,1,0,0,0,7,1,0,0,0,4,73,43
+Lymio,579,579.0,4.4,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Lymio,4.4,1,1,1,0,0,0,5,1,0,0,0,4,83,11
+U.S. POLO ASSN.,721,721.0,3.8,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Polo,3.8,1,1,1,0,0,0,15,3,0,0,0,4,105,23
+U.S. POLO ASSN.,597,597.0,3.8,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Polo,3.8,1,1,1,0,0,0,15,3,0,0,0,4,105,23
+BULLMER,484,484.0,3.5,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,BULLMER,3.5,1,1,1,0,0,0,7,1,0,0,0,4,16,10
+LEOTUDE,377,377.0,3.7,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,LEOTUDE,3.7,1,1,1,0,0,0,7,1,0,0,0,4,73,43
+London Hills,845,845.0,3.8,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,London,3.8,1,1,1,0,0,0,12,2,0,0,0,4,79,31
+Pepe Jeans,532,532.0,3.6,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Pepe,3.6,1,1,1,0,0,0,10,2,0,0,0,4,101,5
+GODFREY,999,999.0,4.0,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,GODFREY,4.0,1,1,1,0,0,0,7,1,0,0,0,4,46,1
+LEOTUDE,299,299.0,3.6,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,LEOTUDE,3.6,1,1,1,0,0,0,7,1,0,0,0,4,73,43
+Pepe Jeans,699,699.0,3.6,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Pepe,3.6,1,1,1,0,0,0,10,2,0,0,0,4,101,5
+AUSK,270,270.0,3.4,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,AUSK,3.4,1,1,1,0,0,0,4,1,0,0,0,4,4,17
+Jockey,"1,299",1299.0,4.2,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,4,63,18
+U.S. POLO ASSN.,759,759.0,3.6,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Polo,3.6,1,1,1,0,0,0,15,3,0,0,0,4,105,23
+"Men's Waffle Knit Raglan Full Sleeve T-Shirt, Off-White & Black",389,389.0,3.8,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Lee,3.8,1,1,1,0,0,0,63,10,0,0,0,4,76,67
+FTX,192,192.0,3.8,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,FTX,3.8,1,1,1,0,0,0,3,1,0,0,0,4,41,3
+Allen Solly,866,866.0,4.0,Amazon India,mens full sleeve tshirt,2026-12-05 02:37:29,Allen,4.0,1,1,1,0,0,0,11,2,0,0,0,4,10,25
+BULLMER,549,549.0,3.5,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,BULLMER,3.5,1,1,1,0,0,0,7,1,0,0,0,3,16,10
+Max,199,199.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Max,4.0,1,1,1,0,0,0,3,1,0,0,0,3,87,29
+Sleepynuts,999,999.0,3.8,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Lee,3.8,1,1,1,0,0,0,10,1,0,0,0,3,76,67
+Lymio,409,409.0,3.6,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Lymio,3.6,1,1,1,0,0,0,5,1,0,0,0,3,83,11
+Allen Solly,491,491.0,4.1,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,3,10,25
+Max,199,199.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Max,4.0,1,1,1,0,0,0,3,1,0,0,0,3,87,29
+Jockey,579,579.0,4.2,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,3,63,18
+AUSK,330,330.0,3.4,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,AUSK,3.4,1,1,1,0,0,0,4,1,0,0,0,3,4,17
+Lux Cozi,403,403.0,3.9,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Lux,3.9,1,1,1,0,0,0,8,2,0,0,0,3,82,9
+London Hills,499,499.0,3.8,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,London,3.8,1,1,1,0,0,0,12,2,0,0,0,3,79,31
+Levi's,389,389.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Levi,4.0,1,1,1,0,0,0,6,1,0,0,0,3,78,15
+Louis Philippe,756,756.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Louis,4.0,1,1,1,0,0,0,14,2,0,0,0,3,81,8
+Lux Cozi,289,289.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Lux,4.0,1,1,1,0,0,0,8,2,0,0,0,3,82,9
+Van Heusen,538,538.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,3,135,25
+Van Heusen,599,599.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,3,135,25
+Jockey,549,549.0,4.2,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,3,63,18
+XENOVAURBAN,"1,043",1043.0,4.1,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Urban,4.1,1,1,1,0,0,0,11,1,0,0,0,3,134,13
+Lux Cozi,374,374.0,3.9,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Lux,3.9,1,1,1,0,0,0,8,2,0,0,0,3,82,9
+Max,199,199.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Max,4.0,1,1,1,0,0,0,3,1,0,0,0,3,87,29
+LAZYCHUNKS,410,410.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,LAZYCHUNKS,4.0,1,1,1,0,0,0,10,1,0,0,0,3,72,2
+London Hills,249,249.0,3.7,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,London,3.7,1,1,1,0,0,0,12,2,0,0,0,3,79,31
+Van Heusen,439.,439.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,3,135,25
+Men's Solid Cotton T-Shirt Pack of 3 | Breathable Round Neck Combo | Half Sleeve | Solid-Regular Fit,751,751.0,4.3,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Lee,4.3,1,1,1,0,0,0,100,18,0,1,1,3,76,67
+Max,169,169.0,3.9,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Max,3.9,1,1,1,0,0,0,3,1,0,0,0,3,87,29
+U.S. POLO ASSN.,464,464.0,4.0,Amazon India,mens cotton tshirt,2026-12-05 02:37:41,Polo,4.0,1,1,1,0,0,0,15,3,0,0,0,3,105,23
+Allen Solly,491,491.0,4.1,Amazon India,mens black tshirt,2026-12-05 02:37:53,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,0,10,25
+Max,199,199.0,4.0,Amazon India,mens black tshirt,2026-12-05 02:37:53,Max,4.0,1,1,1,0,0,0,3,1,0,0,0,0,87,29
+Levi's,389,389.0,4.0,Amazon India,mens black tshirt,2026-12-05 02:37:53,Levi,4.0,1,1,1,0,0,0,6,1,0,0,0,0,78,15
+O3e,365,365.0,4.4,Amazon India,mens black tshirt,2026-12-05 02:37:53,O3e,4.4,1,1,1,0,0,0,3,1,0,0,0,0,97,4
+Lux Cozi,364,364.0,3.8,Amazon India,mens black tshirt,2026-12-05 02:37:53,Lux,3.8,1,1,1,0,0,0,8,2,0,0,0,0,82,9
+Amazon Brand - Symbol,368,368.0,3.9,Amazon India,mens black tshirt,2026-12-05 02:37:53,Amazon,3.9,1,1,1,0,0,0,21,4,0,0,0,0,12,19
+Peter England,602,602.0,4.0,Amazon India,mens black tshirt,2026-12-05 02:37:53,Peter,4.0,1,1,1,0,0,0,13,2,0,0,0,0,102,12
+London Hills,399,399.0,3.7,Amazon India,mens black tshirt,2026-12-05 02:37:53,London,3.7,1,1,1,0,0,0,12,2,0,0,0,0,79,31
+Imsa Moda,299,299.0,4.0,Amazon India,mens black tshirt,2026-12-05 02:37:53,Imsa,4.0,1,1,1,0,0,0,9,2,0,0,0,0,53,7
+Boldfit,350,350.0,4.2,Amazon India,mens black tshirt,2026-12-05 02:37:53,Boldfit,4.2,1,1,1,0,0,0,7,1,0,0,0,0,22,13
+Van Heusen,552,552.0,4.0,Amazon India,mens black tshirt,2026-12-05 02:37:53,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,0,135,25
+Louis Philippe,734,734.0,4.0,Amazon India,mens black tshirt,2026-12-05 02:37:53,Louis,4.0,1,1,1,0,0,0,14,2,0,0,0,0,81,8
+Veirdo,934,934.0,3.9,Amazon India,mens black tshirt,2026-12-05 02:37:53,Veirdo,3.9,1,1,1,0,0,0,6,1,0,0,0,0,136,15
+Jockey,579,579.0,4.2,Amazon India,mens black tshirt,2026-12-05 02:37:53,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,0,63,18
+Men's Premium Crew Neck T-Shirts (Limited Edition),199,199.0,3.8,Amazon India,mens black tshirt,2026-12-05 02:37:53,Men's,3.8,1,1,1,0,0,0,50,7,1,0,0,0,89,2
+QNIM,352,352.0,3.5,Amazon India,mens black tshirt,2026-12-05 02:37:53,QNIM,3.5,1,1,1,0,0,0,4,1,0,0,0,0,107,3
+Noble Monk,387,387.0,3.8,Amazon India,mens black tshirt,2026-12-05 02:37:53,Noble,3.8,1,1,1,0,0,0,10,2,0,0,0,0,96,4
+JACK & JONES,360,360.0,3.7,Amazon India,mens black tshirt,2026-12-05 02:37:53,Jack,3.7,1,1,1,0,0,0,12,3,0,0,0,0,61,3
+DAMENSCH,374,374.0,4.0,Amazon India,mens black tshirt,2026-12-05 02:37:53,DAMENSCH,4.0,1,1,1,0,0,0,8,1,0,0,0,0,29,1
+Pepe Jeans,383,383.0,3.8,Amazon India,mens black tshirt,2026-12-05 02:37:53,Pepe,3.8,1,1,1,0,0,0,10,2,0,0,0,0,101,5
+Amazon Brand - Symbol,329,329.0,4.0,Amazon India,mens black tshirt,2026-12-05 02:37:53,Amazon,4.0,1,1,1,0,0,0,21,4,0,0,0,0,12,19
+AUSK,499,499.0,3.6,Amazon India,mens black tshirt,2026-12-05 02:37:53,AUSK,3.6,1,1,1,0,0,0,4,1,0,0,0,0,4,17
+Allen Solly,847,847.0,4.1,Amazon India,mens black tshirt,2026-12-05 02:37:53,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,0,10,25
+XYXX,386,386.0,3.9,Amazon India,mens black tshirt,2026-12-05 02:37:53,XYXX,3.9,1,1,1,0,0,0,4,1,0,0,0,0,145,2
+Jockey,579,579.0,4.2,Amazon India,mens black tshirt,2026-12-05 02:37:53,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,0,63,18
+Max,199,199.0,4.0,Amazon India,mens white tshirt,2026-12-05 02:38:04,Max,4.0,1,1,1,0,0,0,3,1,0,0,0,17,87,29
+Levi's,389,389.0,4.0,Amazon India,mens white tshirt,2026-12-05 02:38:04,Levi,4.0,1,1,1,0,0,0,6,1,0,0,0,17,78,15
+Peter England,449,449.0,4.0,Amazon India,mens white tshirt,2026-12-05 02:38:04,Peter,4.0,1,1,1,0,0,0,13,2,0,0,0,17,102,12
+Van Heusen,599,599.0,4.0,Amazon India,mens white tshirt,2026-12-05 02:38:04,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,17,135,25
+Lymio,419,419.0,3.3,Amazon India,mens white tshirt,2026-12-05 02:38:04,Lymio,3.3,1,1,1,0,0,0,5,1,0,0,0,17,83,11
+INKKR,261,261.0,3.4,Amazon India,mens white tshirt,2026-12-05 02:38:04,INKKR,3.4,1,1,1,0,0,0,5,1,0,0,0,17,52,1
+T-Shirt,95,95.0,4.2,Amazon India,mens white tshirt,2026-12-05 02:38:04,T-Shirt,4.2,1,1,1,0,0,0,7,1,0,0,0,17,120,1
+O3e,365,365.0,4.4,Amazon India,mens white tshirt,2026-12-05 02:38:04,O3e,4.4,1,1,1,0,0,0,3,1,0,0,0,17,97,4
+Jockey,579,579.0,4.2,Amazon India,mens white tshirt,2026-12-05 02:38:04,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,17,63,18
+Jockey,579,579.0,4.2,Amazon India,mens white tshirt,2026-12-05 02:38:04,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,17,63,18
+Lux Cozi,364,364.0,3.8,Amazon India,mens white tshirt,2026-12-05 02:38:04,Lux,3.8,1,1,1,0,0,0,8,2,0,0,0,17,82,9
+London Hills,399,399.0,3.7,Amazon India,mens white tshirt,2026-12-05 02:38:04,London,3.7,1,1,1,0,0,0,12,2,0,0,0,17,79,31
+Peter England,699,699.0,4.0,Amazon India,mens white tshirt,2026-12-05 02:38:04,Peter,4.0,1,1,1,0,0,0,13,2,0,0,0,17,102,12
+Van Heusen,377,377.0,4.0,Amazon India,mens white tshirt,2026-12-05 02:38:04,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,17,135,25
+Lux Cozi,403,403.0,3.9,Amazon India,mens white tshirt,2026-12-05 02:38:04,Lux,3.9,1,1,1,0,0,0,8,2,0,0,0,17,82,9
+Leriya Fashion,359,359.0,4.1,Amazon India,mens white tshirt,2026-12-05 02:38:04,Leriya,4.1,1,1,1,0,0,0,14,2,0,0,0,17,77,7
+JACK & JONES,450,450.0,3.8,Amazon India,mens white tshirt,2026-12-05 02:38:04,Jack,3.8,1,1,1,0,0,0,12,3,0,0,0,17,61,3
+Leriya Fashion,425,425.0,4.0,Amazon India,mens white tshirt,2026-12-05 02:38:04,Leriya,4.0,1,1,1,0,0,0,14,2,0,0,0,17,77,7
+Allen Solly,847,847.0,4.1,Amazon India,mens white tshirt,2026-12-05 02:38:04,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,17,10,25
+Allen Solly,599,599.0,4.1,Amazon India,mens white tshirt,2026-12-05 02:38:04,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,17,10,25
+Jockey,379,379.0,4.0,Amazon India,mens white tshirt,2026-12-05 02:38:04,Jockey,4.0,1,1,1,0,0,0,6,1,0,0,0,17,63,18
+Boldfit,378,378.0,4.2,Amazon India,mens white tshirt,2026-12-05 02:38:04,Boldfit,4.2,1,1,1,0,0,0,7,1,0,0,0,17,22,13
+Amazon Brand - Symbol,329,329.0,4.0,Amazon India,mens white tshirt,2026-12-05 02:38:04,Amazon,4.0,1,1,1,0,0,0,21,4,0,0,0,17,12,19
+Veirdo,355,355.0,3.8,Amazon India,mens white tshirt,2026-12-05 02:38:04,Veirdo,3.8,1,1,1,0,0,0,6,1,0,0,0,17,136,15
+U.S. POLO ASSN.,721,721.0,3.8,Amazon India,mens white tshirt,2026-12-05 02:38:04,Polo,3.8,1,1,1,0,0,0,15,3,0,0,0,17,105,23
+FTX,371,371.0,3.8,Amazon India,mens sports tshirt,2026-12-05 02:38:19,FTX,3.8,1,1,1,0,0,0,3,1,0,0,0,14,41,3
+ATICX,464,464.0,3.8,Amazon India,mens sports tshirt,2026-12-05 02:38:19,ATICX,3.8,1,1,1,0,0,0,5,1,0,0,0,14,3,1
+Boldfit,396,396.0,4.2,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Boldfit,4.2,1,1,1,0,0,0,7,1,0,0,0,14,22,13
+Kvetoo,359,359.0,3.9,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Kvetoo,3.9,1,1,1,0,0,0,6,1,0,0,0,14,71,1
+"Raves Mens Performance Collared Polo Shirt | Quick Dry, Lightweight, Breathable Sports & Everyday We",299,299.0,3.8,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Polo,3.8,1,1,1,0,0,0,100,15,0,0,0,14,105,23
+AUSK,349,349.0,3.3,Amazon India,mens sports tshirt,2026-12-05 02:38:19,AUSK,3.3,1,1,1,0,0,0,4,1,0,0,0,14,4,17
+"Men's Regular Fit Quick-Dry Active T-Shirt for Gym & Sports – Stylish, Comfortable, and Perfect for ",209,209.0,3.9,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Men's,3.9,1,1,1,0,0,0,100,16,0,0,1,14,89,2
+FTX,192,192.0,3.8,Amazon India,mens sports tshirt,2026-12-05 02:38:19,FTX,3.8,1,1,1,0,0,0,3,1,0,0,0,14,41,3
+TECHNOSPORT,289,289.0,4.2,Amazon India,mens sports tshirt,2026-12-05 02:38:19,TECHNOSPORT,4.2,1,1,1,0,0,0,11,1,0,0,0,14,123,1
+Boldfit,378,378.0,4.0,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Boldfit,4.0,1,1,1,0,0,0,7,1,0,0,0,14,22,13
+Boldfit,339,339.0,4.0,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Boldfit,4.0,1,1,1,0,0,0,7,1,0,0,0,14,22,13
+PUMA,519,519.0,3.9,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Puma,3.9,1,1,1,0,0,0,4,1,0,0,0,14,106,4
+adidas,649,649.0,3.9,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Adidas,3.9,1,1,1,0,0,0,6,1,0,0,0,14,7,3
+PUMA,629,629.0,4.1,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Puma,4.1,1,1,1,0,0,0,4,1,0,0,0,14,106,4
+Allen Solly,491,491.0,4.1,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,14,10,25
+adidas,649,649.0,3.9,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Adidas,3.9,1,1,1,0,0,0,6,1,0,0,0,14,7,3
+Noble Monk,999,999.0,3.5,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Noble,3.5,1,1,1,0,0,0,10,2,0,0,0,14,96,4
+Boldfit,499,499.0,4.0,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Boldfit,4.0,1,1,1,0,0,0,7,1,0,0,0,14,22,13
+CHKOKKO,312,312.0,4.0,Amazon India,mens sports tshirt,2026-12-05 02:38:19,CHKOKKO,4.0,1,1,1,0,0,0,7,1,0,0,0,14,26,3
+PUMA,674,674.0,4.0,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Puma,4.0,1,1,1,0,0,0,4,1,0,0,0,14,106,4
+Boldfit,449,449.0,3.8,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Boldfit,3.8,1,1,1,0,0,0,7,1,0,0,0,14,22,13
+Boldfit,378,378.0,4.0,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Boldfit,4.0,1,1,1,0,0,0,7,1,0,0,0,14,22,13
+Jockey,849,849.0,4.2,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Jockey,4.2,1,1,1,0,0,0,6,1,0,0,0,14,63,18
+Pepe Jeans,450,450.0,3.6,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Pepe,3.6,1,1,1,0,0,0,10,2,0,0,0,14,101,5
+"Raves Mens Pique Polo T-Shirt | Cotton Rich, Smart Fit Polo with Embroidered Logo | Casual & Sports ",299,299.0,3.8,Amazon India,mens sports tshirt,2026-12-05 02:38:19,Polo,3.8,1,1,1,0,0,0,100,18,0,1,0,14,105,23
+DEEMOON,470,470.0,3.6,Amazon India,mens casual tshirt,2026-12-05 02:38:30,DEEMOON,3.6,1,1,1,0,0,0,7,1,0,0,0,2,31,2
+U TURN,378,378.0,3.5,Amazon India,mens casual tshirt,2026-12-05 02:38:30,U,3.5,1,1,1,0,0,0,6,2,0,0,0,2,133,3
+Majestic Man,563,563.0,4.0,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Majestic,4.0,1,1,1,0,0,0,12,2,0,0,0,2,86,4
+Allen Solly,491,491.0,4.1,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,2,10,25
+Majestic Man,516,516.0,3.8,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Majestic,3.8,1,1,1,0,0,0,12,2,0,0,0,2,86,4
+"Men’s Full Sleeve Plain Shirt, Cotton Regular Fit Formal Shirts for Men, Casual Stylish Shirt for Ma",379,379.0,3.7,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Lee,3.7,1,1,1,0,0,0,100,17,0,1,1,2,76,67
+DEELMO,470,470.0,3.6,Amazon India,mens casual tshirt,2026-12-05 02:38:30,DEELMO,3.6,1,1,1,0,0,0,6,1,0,0,0,2,30,7
+Men Regular Fit Solid Cotton Blend Full Sleeves Spread Collar Button Down Casual Shirt,399,399.0,5.0,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Lee,5.0,1,1,1,0,0,0,86,14,0,1,1,2,76,67
+Highlander,449,449.0,4.0,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Highlander,4.0,1,1,1,0,0,0,10,1,0,0,0,2,51,2
+Imsa Moda,299,299.0,4.0,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Imsa,4.0,1,1,1,0,0,0,9,2,0,0,0,2,53,7
+CB-COLEBROOK,319,319.0,3.7,Amazon India,mens casual tshirt,2026-12-05 02:38:30,CB-COLEBROOK,3.7,1,1,1,0,0,0,12,1,0,0,0,2,25,4
+DEELMO,470,470.0,3.8,Amazon India,mens casual tshirt,2026-12-05 02:38:30,DEELMO,3.8,1,1,1,0,0,0,6,1,0,0,0,2,30,7
+Youth First Men's Cotton Blend Casual Shirt for Men | Regular Fit Solid Full Sleeve | Soft Comfortab,227,227.0,3.3,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Lee,3.3,1,1,1,0,0,0,100,18,0,1,1,2,76,67
+CB-COLEBROOK,469,469.0,3.5,Amazon India,mens casual tshirt,2026-12-05 02:38:30,CB-COLEBROOK,3.5,1,1,1,0,0,0,12,1,0,0,0,2,25,4
+FINIVO FASHION,499,499.0,3.8,Amazon India,mens casual tshirt,2026-12-05 02:38:30,FINIVO,3.8,1,1,1,0,0,0,14,2,0,0,0,2,37,3
+Men's Brown Solid Full Sleeve Casual Shirt with Chest Pocket,299,299.0,3.6,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Lee,3.6,1,1,1,0,0,0,60,10,0,0,0,2,76,67
+Majestic Man,516,516.0,4.0,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Majestic,4.0,1,1,1,0,0,0,12,2,0,0,0,2,86,4
+THE INDIAN GARAGE CO,560,560.0,3.9,Amazon India,mens casual tshirt,2026-12-05 02:38:30,THE,3.9,1,1,1,0,0,0,20,4,0,0,0,2,125,6
+Allen Solly,909,909.0,3.7,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Allen,3.7,1,1,1,0,0,0,11,2,0,0,0,2,10,25
+Highlander,449,449.0,4.0,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Highlander,4.0,1,1,1,0,0,0,10,1,0,0,0,2,51,2
+IndoPrimo,399,399.0,4.1,Amazon India,mens casual tshirt,2026-12-05 02:38:30,IndoPrimo,4.1,1,1,1,0,0,0,9,1,0,0,0,2,54,1
+FINIVO FASHION,499,499.0,3.8,Amazon India,mens casual tshirt,2026-12-05 02:38:30,FINIVO,3.8,1,1,1,0,0,0,14,2,0,0,0,2,37,3
+Peter England,719,719.0,3.9,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Peter,3.9,1,1,1,0,0,0,13,2,0,0,0,2,102,12
+The Souled Store,"1,398",1398.0,4.3,Amazon India,mens casual tshirt,2026-12-05 02:38:30,The,4.3,1,1,1,0,0,0,16,3,0,0,0,2,129,7
+Louis Philippe,"1,399",1399.0,4.1,Amazon India,mens casual tshirt,2026-12-05 02:38:30,Louis,4.1,1,1,1,0,0,0,14,2,0,0,0,2,81,8
+NOBERO,"1,189",1189.0,4.0,Amazon India,mens premium tshirt,2026-12-05 02:38:39,NOBERO,4.0,1,1,1,0,0,0,6,1,0,0,0,10,92,7
+Allen Solly,491,491.0,4.1,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,10,10,25
+Peter England,699,699.0,4.0,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Peter,4.0,1,1,1,0,0,0,13,2,0,0,0,10,102,12
+GRECIILOOKS,549,549.0,3.8,Amazon India,mens premium tshirt,2026-12-05 02:38:39,GRECIILOOKS,3.8,1,1,1,0,0,0,11,1,0,0,0,10,47,4
+Men's Cotton Rich Polo T-Shirt with Crest Emblem,498,498.0,3.2,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Polo,3.2,1,1,1,0,0,0,48,8,0,1,0,10,105,23
+Allen Solly,615,615.0,4.1,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Allen,4.1,1,1,1,0,0,0,11,2,0,0,0,10,10,25
+Peter England,598,598.0,4.0,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Peter,4.0,1,1,1,0,0,0,13,2,0,0,0,10,102,12
+BlissClub,"1,599",1599.0,4.6,Amazon India,mens premium tshirt,2026-12-05 02:38:39,BlissClub,4.6,1,1,1,0,0,0,9,1,0,0,0,10,20,1
+GRECIILOOKS,549,549.0,3.8,Amazon India,mens premium tshirt,2026-12-05 02:38:39,GRECIILOOKS,3.8,1,1,1,0,0,0,11,1,0,0,0,10,47,4
+STELLERS,938,938.0,3.9,Amazon India,mens premium tshirt,2026-12-05 02:38:39,STELLERS,3.9,1,1,1,0,0,0,8,1,0,0,0,10,113,1
+Van Heusen,486,486.0,4.0,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,10,135,25
+Jockey,"1,399",1399.0,4.8,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Jockey,4.8,1,1,1,0,0,0,6,1,0,0,0,10,63,18
+Septem,349,349.0,,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Septem,3.9,0,1,1,0,0,0,6,1,0,0,0,10,115,1
+BULLMER,549,549.0,3.5,Amazon India,mens premium tshirt,2026-12-05 02:38:39,BULLMER,3.5,1,1,1,0,0,0,7,1,0,0,0,10,16,10
+Levi's,389,389.0,4.0,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Levi,4.0,1,1,1,0,0,0,6,1,0,0,0,10,78,15
+Van Heusen,371,371.0,4.0,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Van Heusen,4.0,1,1,1,0,0,0,10,2,0,0,0,10,135,25
+Polo T Shirt for Men | T Shirt for Man | Collar T Shirt Style Men (Available Packs Also)(18-21),427,427.0,4.8,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Polo,4.8,1,1,1,0,0,0,95,19,0,0,0,10,105,23
+LEOTUDE,299,299.0,4.1,Amazon India,mens premium tshirt,2026-12-05 02:38:39,LEOTUDE,4.1,1,1,1,0,0,0,7,1,0,0,0,10,73,43
+Veirdo,699,699.0,4.3,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Veirdo,4.3,1,1,1,0,0,0,6,1,0,0,0,10,136,15
+Bewakoof,676,676.0,4.2,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Bewakoof,4.2,1,1,1,0,0,0,8,1,0,0,0,10,19,6
+LEOTUDE,329,329.0,3.9,Amazon India,mens premium tshirt,2026-12-05 02:38:39,LEOTUDE,3.9,1,1,1,0,0,0,7,1,0,0,0,10,73,43
+AWG ALL WEATHER GEAR,529,529.0,3.9,Amazon India,mens premium tshirt,2026-12-05 02:38:39,AWG,3.9,1,1,1,0,0,0,20,4,0,0,0,10,5,1
+"Men's Pure Cotton Polo T-Shirt, Solid, Regular Fit, Half Sleeve",479,479.0,3.8,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Polo,3.8,1,1,1,0,0,0,63,10,0,1,1,10,105,23
+Symbol Premium,729,729.0,3.8,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Symbol,3.8,1,1,1,0,0,0,14,2,1,0,0,10,119,3
+Men T-Shirt | T-Shirt for Men | Polo T Shirt (Polo-55-58),427,427.0,4.2,Amazon India,mens premium tshirt,2026-12-05 02:38:39,Polo,4.2,1,1,1,0,0,0,57,11,0,0,0,10,105,23
+Symbol Premium,529,529.0,4.0,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Symbol,4.0,1,1,1,1,0,1,14,2,1,0,0,28,119,3
+Amazon Brand - Symbol,399,399.0,4.2,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Amazon,4.2,1,1,1,1,0,1,21,4,0,0,0,28,12,19
+Amazon Brand - Symbol,429,429.0,4.0,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Amazon,4.0,1,1,1,1,0,1,21,4,0,0,0,28,12,19
+Sleepynuts,999,999.0,3.9,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Lee,3.9,1,1,1,1,0,1,10,1,0,0,0,28,76,67
+"Women's Pima Cotton T-Shirt, Round Neck Half Sleeve Plain Tee, Soft Breathable Regular Fit Cotton To",399,399.0,5.0,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Lee,5.0,1,1,1,1,0,1,100,16,0,1,1,28,76,67
+Max,199,199.0,3.9,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Max,3.9,1,1,1,1,0,1,3,1,0,0,0,28,87,29
+CLASSIC TEES,299,299.0,4.0,Amazon India,womens plain tshirt,2026-12-05 02:38:53,CLASSIC,4.0,1,1,1,1,0,1,12,2,0,0,0,28,27,9
+Amazon Brand - Symbol,429,429.0,4.0,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Amazon,4.0,1,1,1,1,0,1,21,4,0,0,0,28,12,19
+Sleepynuts,999,999.0,3.9,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Lee,3.9,1,1,1,1,0,1,10,1,0,0,0,28,76,67
+Sleepynuts,999,999.0,3.9,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Lee,3.9,1,1,1,1,0,1,10,1,0,0,0,28,76,67
+Van Heusen,538,538.0,3.9,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Van Heusen,3.9,1,1,1,1,0,1,10,2,0,0,0,28,135,25
+JUNEBERRY,358,358.0,4.0,Amazon India,womens plain tshirt,2026-12-05 02:38:53,JUNEBERRY,4.0,1,1,1,1,0,1,9,1,0,0,0,28,58,18
+Women's Cotton Blend Round Neck Half Sleeve T-Shirt | Solid Casual Regular Fit Tee | Soft Breathable,299,299.0,,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Lee,3.9,0,1,1,1,0,1,100,17,0,1,1,28,76,67
+JUNEBERRY,999,999.0,4.2,Amazon India,womens plain tshirt,2026-12-05 02:38:53,JUNEBERRY,4.2,1,1,1,1,0,1,9,1,0,0,0,28,58,18
+Van Heusen,449,449.0,4.1,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Van Heusen,4.1,1,1,1,1,0,1,10,2,0,0,0,28,135,25
+London Hills,947,947.0,3.8,Amazon India,womens plain tshirt,2026-12-05 02:38:53,London,3.8,1,1,1,1,0,1,12,2,0,0,0,28,79,31
+LEOTUDE,303,303.0,3.6,Amazon India,womens plain tshirt,2026-12-05 02:38:53,LEOTUDE,3.6,1,1,1,1,0,1,7,1,0,0,0,28,73,43
+Max,199,199.0,3.9,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Max,3.9,1,1,1,1,0,1,3,1,0,0,0,28,87,29
+JUNEBERRY,899,899.0,4.2,Amazon India,womens plain tshirt,2026-12-05 02:38:53,JUNEBERRY,4.2,1,1,1,1,0,1,9,1,0,0,0,28,58,18
+Amazon Brand - Symbol,399,399.0,4.2,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Amazon,4.2,1,1,1,1,0,1,21,4,0,0,0,28,12,19
+XENOVAURBAN,520,520.0,3.8,Amazon India,womens plain tshirt,2026-12-05 02:38:53,Urban,3.8,1,1,1,1,0,1,11,1,0,0,0,28,134,13
+WEET,419,419.0,4.1,Amazon India,womens plain tshirt,2026-12-05 02:38:53,WEET,4.1,1,1,1,1,0,1,4,1,0,0,0,28,137,1
+CLASSIC TEES,299,299.0,4.0,Amazon India,womens plain tshirt,2026-12-05 02:38:53,CLASSIC,4.0,1,1,1,1,0,1,12,2,0,0,0,28,27,9
+CLASSIC TEES,299,299.0,4.0,Amazon India,womens plain tshirt,2026-12-05 02:38:53,CLASSIC,4.0,1,1,1,1,0,1,12,2,0,0,0,28,27,9
+JUNEBERRY,356,356.0,4.0,Amazon India,womens plain tshirt,2026-12-05 02:38:53,JUNEBERRY,4.0,1,1,1,1,0,1,9,1,0,0,0,28,58,18
+LEOTUDE,879,879.0,3.8,Amazon India,womens printed tshirt,2026-12-05 02:39:06,LEOTUDE,3.8,1,1,1,1,1,0,7,1,0,0,0,29,73,43
+London Hills,998,998.0,4.0,Amazon India,womens printed tshirt,2026-12-05 02:39:06,London,4.0,1,1,1,1,1,0,12,2,0,0,0,29,79,31
+Women Cotton Blend Printed T-Shirt Combo | Full Sleeve Round Neck Casual Wear for Girls_(Pack of 2),499,499.0,3.5,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Lee,3.5,1,1,1,1,1,0,99,17,0,1,0,29,76,67
+Jawdrobe,399,399.0,4.0,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Jawdrobe,4.0,1,1,1,1,1,0,8,1,0,0,0,29,62,11
+Women Printed Cotton T-Shirt and Track Pant Co-Ord Night Suit for Women,599,599.0,4.0,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Women,4.0,1,1,1,1,1,0,71,12,0,1,0,29,140,3
+The Souled Store,799,799.0,4.2,Amazon India,womens printed tshirt,2026-12-05 02:39:06,The,4.2,1,1,1,1,1,0,16,3,0,0,0,29,129,7
+Women Cotton Blend Printed T-Shirt Combo | Full Sleeve Round Neck Casual Wear for Girls_(Pack of 2),499,499.0,3.5,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Lee,3.5,1,1,1,1,1,0,99,17,0,1,0,29,76,67
+LEOTUDE,331,331.0,3.7,Amazon India,womens printed tshirt,2026-12-05 02:39:06,LEOTUDE,3.7,1,1,1,1,1,0,7,1,0,0,0,29,73,43
+NOBERO,469,469.0,3.9,Amazon India,womens printed tshirt,2026-12-05 02:39:06,NOBERO,3.9,1,1,1,1,1,0,6,1,0,0,0,29,92,7
+London Hills,329,329.0,4.0,Amazon India,womens printed tshirt,2026-12-05 02:39:06,London,4.0,1,1,1,1,1,0,12,2,0,0,0,29,79,31
+NOBERO,449,449.0,3.5,Amazon India,womens printed tshirt,2026-12-05 02:39:06,NOBERO,3.5,1,1,1,1,1,0,6,1,0,0,0,29,92,7
+Women’s Printed Top | Round Neck Short Sleeve Casual T-Shirt | Stylish Regular Fit Top for Women,299,299.0,3.0,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Lee,3.0,1,1,1,1,1,0,96,17,0,0,1,29,76,67
+JUNEBERRY,378,378.0,4.2,Amazon India,womens printed tshirt,2026-12-05 02:39:06,JUNEBERRY,4.2,1,1,1,1,1,0,9,1,0,0,0,29,58,18
+NOBERO,449,449.0,4.2,Amazon India,womens printed tshirt,2026-12-05 02:39:06,NOBERO,4.2,1,1,1,1,1,0,6,1,0,0,0,29,92,7
+NOBERO,559,559.0,4.7,Amazon India,womens printed tshirt,2026-12-05 02:39:06,NOBERO,4.7,1,1,1,1,1,0,6,1,0,0,0,29,92,7
+PUMA,549,549.0,4.1,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Puma,4.1,1,1,1,1,1,0,4,1,0,0,0,29,106,4
+"Family Matching Vacay Vibes T-Shirt for Men, Women & Kids | Vacation Graphic Printed Cotton Round Ne",399,399.0,4.0,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Family,4.0,1,1,1,1,1,0,100,17,0,1,0,29,45,1
+Women Cotton Blend Printed T-Shirt Combo | Full Sleeve Round Neck Casual Wear for Girls_(Pack of 2),499,499.0,3.5,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Lee,3.5,1,1,1,1,1,0,99,17,0,1,0,29,76,67
+Travel T Shirt for Men & Women | Wander Explore Adventure Graphic Printed Cotton Round Neck Half Sle,399,399.0,5.0,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Travel,5.0,1,1,1,1,1,0,100,18,0,1,0,29,131,3
+Travel T Shirt for Men & Women | Wander Explore Adventure Graphic Printed Cotton Round Neck Half Sle,399,399.0,5.0,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Travel,5.0,1,1,1,1,1,0,100,18,0,1,0,29,131,3
+Travel T Shirt for Men & Women | Wander Explore Adventure Graphic Printed Cotton Round Neck Half Sle,399,399.0,5.0,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Travel,5.0,1,1,1,1,1,0,100,18,0,1,0,29,131,3
+Women Cotton Blend Printed T-Shirt Combo | Full Sleeve Round Neck Casual Wear for Girls_(Pack of 2),499,499.0,3.5,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Lee,3.5,1,1,1,1,1,0,99,17,0,1,0,29,76,67
+Women’s Printed Top | Round Neck Short Sleeve Casual T-Shirt | Stylish Regular Fit Top for Women,299,299.0,,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Lee,3.9,0,1,1,1,1,0,96,17,0,0,1,29,76,67
+"Women's Cotton Printed t Shirt,Long Sleeves, Pretty Cat Graphic",249,249.0,,Amazon India,womens printed tshirt,2026-12-05 02:39:06,Lee,3.9,0,1,1,1,1,0,63,9,0,1,0,29,76,67
+LEOTUDE,331,331.0,3.4,Amazon India,womens printed tshirt,2026-12-05 02:39:06,LEOTUDE,3.4,1,1,1,1,1,0,7,1,0,0,0,29,73,43
+MIKRAM,199,199.0,3.5,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,MIKRAM,3.5,1,1,1,1,1,0,6,1,0,0,0,23,84,6
+Women's Oversized Varsity Graphic T-Shirt | Brown V-Neck Half Sleeve Loose Fit Athletic Jersey Top f,249,249.0,4.0,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,Lee,4.0,1,1,1,1,1,0,100,16,0,0,1,23,76,67
+AUSK,349,349.0,3.7,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,AUSK,3.7,1,1,1,1,1,0,4,1,0,0,0,23,4,17
+"Women's Typography Round Neck Cotton-Blend T-Shirts, Oversized Drop Shoulder Boho Style T-Shirt",399,399.0,3.6,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,Women's,3.6,1,1,1,1,1,0,95,12,0,1,1,23,141,8
+Women's Oversized Printed Cotton T-Shirt | Bio Washed Soft Cotton | Relaxed Fit | Round Neck | Half ,399,399.0,4.0,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,Women's,4.0,1,1,1,1,1,0,100,18,0,1,1,23,141,8
+SHAIRA FASHION,299,299.0,4.0,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,SHAIRA,4.0,1,1,1,1,1,0,14,2,0,0,0,23,111,2
+AUSK,298,298.0,3.7,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,AUSK,3.7,1,1,1,1,1,0,4,1,0,0,0,23,4,17
+SXV STYLE,630,630.0,4.3,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,SXV,4.3,1,1,1,1,1,0,9,2,0,0,0,23,114,2
+Jawdrobe,385,385.0,4.0,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,Jawdrobe,4.0,1,1,1,1,1,0,8,1,0,0,0,23,62,11
+Akar,299,299.0,3.6,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,Akar,3.6,1,1,1,1,1,0,4,1,0,0,0,23,9,2
+JUNEBERRY,399,399.0,4.0,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,JUNEBERRY,4.0,1,1,1,1,1,0,9,1,0,0,0,23,58,18
+Jawdrobe,384,384.0,3.9,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,Jawdrobe,3.9,1,1,1,1,1,0,8,1,0,0,0,23,62,11
+Women's Cotton T-Shirt | Over Sized Fit Half Sleeve | 100% Cotton Women T Shirt,268,268.0,3.8,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,Lee,3.8,1,1,1,1,1,0,79,15,0,1,0,23,76,67
+London Hills,596.,596.0,3.9,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,London,3.9,1,1,1,1,1,0,12,2,0,0,0,23,79,31
+London Hills,574,574.0,3.8,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,London,3.8,1,1,1,1,1,0,12,2,0,0,0,23,79,31
+JUNEBERRY,449,449.0,4.2,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,JUNEBERRY,4.2,1,1,1,1,1,0,9,1,0,0,0,23,58,18
+JUNEBERRY,378,378.0,4.1,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,JUNEBERRY,4.1,1,1,1,1,1,0,9,1,0,0,0,23,58,18
+"Oversized T Shirt for Women, Relaxed Fit Printed Tshirt, Stylish Baggy Casual Top for Women, Trendy ",220,220.0,2.9,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,Oversized,2.9,1,1,1,1,1,0,100,16,0,0,1,23,98,3
+Brave One,265,265.0,3.6,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,Brave,3.6,1,1,1,1,1,0,9,2,0,0,0,23,24,1
+"Women's Graphic T-Shirt, White, Cute Girl Print, Short Sleeve, Casual Style",279,279.0,5.0,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,Lee,5.0,1,1,1,1,1,0,75,11,0,0,0,23,76,67
+JUNEBERRY,449,449.0,4.1,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,JUNEBERRY,4.1,1,1,1,1,1,0,9,1,0,0,0,23,58,18
+MIKRAM,199,199.0,3.5,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,MIKRAM,3.5,1,1,1,1,1,0,6,1,0,0,0,23,84,6
+SXV STYLE,630,630.0,4.5,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,SXV,4.5,1,1,1,1,1,0,9,2,0,0,0,23,114,2
+LEOTUDE,329,329.0,5.0,Amazon India,womens graphic tshirt,2026-12-05 02:39:17,LEOTUDE,5.0,1,1,1,1,1,0,7,1,0,0,0,23,73,43
+MIKRAM,199,199.0,3.5,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,MIKRAM,3.5,1,1,1,1,0,0,6,1,0,0,0,27,84,6
+AUSK,349,349.0,3.7,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,AUSK,3.7,1,1,1,1,0,0,4,1,0,0,0,27,4,17
+AUSK,298,298.0,3.7,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,AUSK,3.7,1,1,1,1,0,0,4,1,0,0,0,27,4,17
+Women's Oversized Varsity Graphic T-Shirt | Brown V-Neck Half Sleeve Loose Fit Athletic Jersey Top f,249,249.0,4.0,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,Lee,4.0,1,1,1,1,0,0,100,16,0,0,1,27,76,67
+MIKRAM,199,199.0,3.5,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,MIKRAM,3.5,1,1,1,1,0,0,6,1,0,0,0,27,84,6
+SHAIRA FASHION,299,299.0,4.0,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,SHAIRA,4.0,1,1,1,1,0,0,14,2,0,0,0,27,111,2
+LEOTUDE,329,329.0,3.9,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,LEOTUDE,3.9,1,1,1,1,0,0,7,1,0,0,0,27,73,43
+London Hills,769,769.0,4.0,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,London,4.0,1,1,1,1,0,0,12,2,0,0,0,27,79,31
+AUSK,349,349.0,3.7,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,AUSK,3.7,1,1,1,1,0,0,4,1,0,0,0,27,4,17
+TQH,292,292.0,3.8,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,TQH,3.8,1,1,1,1,0,0,3,1,0,0,0,27,126,5
+Women's Oversized Printed Cotton T-Shirt | Bio Washed Soft Cotton | Relaxed Fit | Round Neck | Half ,399,399.0,4.0,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,Women's,4.0,1,1,1,1,0,0,100,18,0,1,1,27,141,8
+The Souled Store,799,799.0,4.2,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,The,4.2,1,1,1,1,0,0,16,3,0,0,0,27,129,7
+London Hills,769,769.0,4.0,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,London,4.0,1,1,1,1,0,0,12,2,0,0,0,27,79,31
+LEOTUDE,299,299.0,3.4,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,LEOTUDE,3.4,1,1,1,1,0,0,7,1,0,0,0,27,73,43
+LEOTUDE,299,299.0,4.1,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,LEOTUDE,4.1,1,1,1,1,0,0,7,1,0,0,0,27,73,43
+Jawdrobe,384,384.0,3.9,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,Jawdrobe,3.9,1,1,1,1,0,0,8,1,0,0,0,27,62,11
+TQH,280,280.0,3.7,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,TQH,3.7,1,1,1,1,0,0,3,1,0,0,0,27,126,5
+JUNEBERRY,899,899.0,4.2,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,JUNEBERRY,4.2,1,1,1,1,0,0,9,1,0,0,0,27,58,18
+BLACKSTEP,399,399.0,4.0,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,BLACKSTEP,4.0,1,1,1,1,0,0,9,1,0,0,0,27,15,3
+KSHS,380,380.0,4.0,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,KSHS,4.0,1,1,1,1,0,0,4,1,0,0,0,27,68,2
+AUSK,349,349.0,3.8,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,AUSK,3.8,1,1,1,1,0,0,4,1,0,0,0,27,4,17
+Jawdrobe,399,399.0,4.0,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,Jawdrobe,4.0,1,1,1,1,0,0,8,1,0,0,0,27,62,11
+Jawdrobe,399,399.0,4.0,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,Jawdrobe,4.0,1,1,1,1,0,0,8,1,0,0,0,27,62,11
+Max,347,347.0,3.9,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,Max,3.9,1,1,1,1,0,0,3,1,0,0,0,27,87,29
+Akar,299,299.0,3.6,Amazon India,womens oversized tshirt,2026-12-05 02:39:26,Akar,3.6,1,1,1,1,0,0,4,1,0,0,0,27,9,2
+Dream Beauty Fashion,214,214.0,4.0,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,226,226.0,3.7,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,199,199.0,4.0,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,226,226.0,3.7,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,178,178.0,3.4,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.4,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,192,192.0,3.8,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.8,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,204,204.0,3.7,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,190,190.0,3.4,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.4,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,214,214.0,4.0,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,199,199.0,4.0,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+KARMA APPAREL,472,472.0,3.7,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,KARMA,3.7,1,1,1,1,0,0,13,2,0,0,0,21,66,1
+London Hills,349,349.0,3.9,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,London,3.9,1,1,1,1,0,0,12,2,0,0,0,21,79,31
+Dream Beauty Fashion,206,206.0,3.7,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,193,193.0,3.6,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.6,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Jawdrobe,399,399.0,4.0,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Jawdrobe,4.0,1,1,1,1,0,0,8,1,0,0,0,21,62,11
+Dream Beauty Fashion,243,243.0,3.7,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,222,222.0,4.0,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,186,186.0,3.4,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.4,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,186,186.0,3.6,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.6,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,234,234.0,3.8,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.8,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,214,214.0,3.7,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Dream Beauty Fashion,244,244.0,3.8,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.8,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Sfytt,399,399.0,4.0,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Sfytt,4.0,1,1,1,1,0,0,5,1,0,0,0,21,116,1
+Dream Beauty Fashion,214,214.0,3.7,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,21,35,42
+Aahwan,284,284.0,3.9,Amazon India,womens crop top tshirt,2026-12-05 02:39:38,Aahwan,3.9,1,1,1,1,0,0,6,1,0,0,0,21,6,1
+MIKRAM,199,199.0,3.5,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,MIKRAM,3.5,1,1,1,1,0,0,6,1,0,0,0,20,84,6
+Max,162,162.0,3.7,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Max,3.7,1,1,1,1,0,0,3,1,0,0,0,20,87,29
+Women's Oversized Printed Cotton T-Shirt | Bio Washed Soft Cotton | Relaxed Fit | Round Neck | Half ,399,399.0,4.0,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Women's,4.0,1,1,1,1,0,0,100,18,0,1,1,20,141,8
+TQH,260,260.0,3.8,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,TQH,3.8,1,1,1,1,0,0,3,1,0,0,0,20,126,5
+London Hills,769,769.0,4.0,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,London,4.0,1,1,1,1,0,0,12,2,0,0,0,20,79,31
+London Hills,574,574.0,3.8,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,London,3.8,1,1,1,1,0,0,12,2,0,0,0,20,79,31
+Max,209,209.0,4.2,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Max,4.2,1,1,1,1,0,0,3,1,0,0,0,20,87,29
+Women's Cotton T-Shirt | Over Sized Fit Half Sleeve | 100% Cotton Women T Shirt | Aesthetic Summer W,269,269.0,3.8,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Lee,3.8,1,1,1,1,0,0,100,19,0,1,0,20,76,67
+JUNEBERRY,899,899.0,4.2,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,JUNEBERRY,4.2,1,1,1,1,0,0,9,1,0,0,0,20,58,18
+Max,209,209.0,4.1,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Max,4.1,1,1,1,1,0,0,3,1,0,0,0,20,87,29
+Sleepynuts,999,999.0,3.9,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Lee,3.9,1,1,1,1,0,0,10,1,0,0,0,20,76,67
+Women's Cotton T-Shirt | Over Sized Fit Half Sleeve | 100% Cotton Women T Shirt,299,299.0,3.8,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Lee,3.8,1,1,1,1,0,0,79,15,0,1,0,20,76,67
+Fabricorn,402,402.0,4.0,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Fabricorn,4.0,1,1,1,1,0,0,9,1,0,0,0,20,44,5
+AUSK,298,298.0,3.7,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,AUSK,3.7,1,1,1,1,0,0,4,1,0,0,0,20,4,17
+Allen Solly,380,380.0,4.0,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Allen,4.0,1,1,1,1,0,0,11,2,0,0,0,20,10,25
+Jockey,579,579.0,4.2,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Jockey,4.2,1,1,1,1,0,0,6,1,0,0,0,20,63,18
+CLASSIC TEES,299,299.0,4.0,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,CLASSIC,4.0,1,1,1,1,0,0,12,2,0,0,0,20,27,9
+Amazon Brand - Symbol,429,429.0,4.0,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Amazon,4.0,1,1,1,1,0,0,21,4,0,0,0,20,12,19
+London Hills,998,998.0,4.0,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,London,4.0,1,1,1,1,0,0,12,2,0,0,0,20,79,31
+Bewakoof,468,468.0,4.2,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Bewakoof,4.2,1,1,1,1,0,0,8,1,0,0,0,20,19,6
+Women’s Slim Fit Graphic Printed T-Shirt | Soft 100% Cotton Fabric | Round Neck Half Sleeve Casual T,499,499.0,4.1,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Lee,4.1,1,1,1,1,0,0,100,18,0,1,1,20,76,67
+London Hills,804,804.0,3.9,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,London,3.9,1,1,1,1,0,0,12,2,0,0,0,20,79,31
+Max,199,199.0,3.9,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Max,3.9,1,1,1,1,0,0,3,1,0,0,0,20,87,29
+London Hills,947,947.0,3.8,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,London,3.8,1,1,1,1,0,0,12,2,0,0,0,20,79,31
+Jawdrobe,384,384.0,3.9,Amazon India,womens cotton tshirt,2026-12-05 02:39:49,Jawdrobe,3.9,1,1,1,1,0,0,8,1,0,0,0,20,62,11
+Fabricorn,926,926.0,4.1,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Fabricorn,4.1,1,1,1,1,0,0,9,1,0,0,0,31,44,5
+Amazon Brand - Symbol,429,429.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Amazon,4.0,1,1,1,1,0,0,21,4,0,0,0,31,12,19
+Amazon Brand - Symbol,429,429.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Amazon,4.0,1,1,1,1,0,0,21,4,0,0,0,31,12,19
+Max,179,179.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Max,4.0,1,1,1,1,0,0,3,1,0,0,0,31,87,29
+Women's Oversized Varsity Graphic T-Shirt | Brown V-Neck Half Sleeve Loose Fit Athletic Jersey Top f,249,249.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Lee,4.0,1,1,1,1,0,0,100,16,0,0,1,31,76,67
+CLASSIC TEES,299,299.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,CLASSIC,4.0,1,1,1,1,0,0,12,2,0,0,0,31,27,9
+CLASSIC TEES,299,299.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,CLASSIC,4.0,1,1,1,1,0,0,12,2,0,0,0,31,27,9
+CLASSIC TEES,299,299.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,CLASSIC,4.0,1,1,1,1,0,0,12,2,0,0,0,31,27,9
+JUNEBERRY,399,399.0,3.8,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,JUNEBERRY,3.8,1,1,1,1,0,0,9,1,0,0,0,31,58,18
+JUNEBERRY,399,399.0,3.8,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,JUNEBERRY,3.8,1,1,1,1,0,0,9,1,0,0,0,31,58,18
+Women Solid V Neck T-Shirt | Cotton Blend Short Sleeve Casual Tee | Stylish Everyday Fashion Collect,183,183.0,,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Lee,3.9,0,1,1,1,0,0,100,17,0,1,0,31,76,67
+"Women's Casual V-Neck T-Shirt, Short Sleeve, Cotton Blend, Solid Black, Relaxed Fit, Rolled Cuff Sum",399,399.0,3.6,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Lee,3.6,1,1,1,1,0,0,100,15,0,1,1,31,76,67
+Amazon Brand - Symbol,429,429.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Amazon,4.0,1,1,1,1,0,0,21,4,0,0,0,31,12,19
+Amazon Brand - Symbol,429,429.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Amazon,4.0,1,1,1,1,0,0,21,4,0,0,0,31,12,19
+Fabricorn,328,328.0,3.9,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Fabricorn,3.9,1,1,1,1,0,0,9,1,0,0,0,31,44,5
+Women Oversized V Neck T-Shirt | Number Graphic Printed Casual Tee | Cotton Blend Y2K Street Fashion,249,249.0,3.3,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Women,3.3,1,1,1,1,0,0,100,17,0,1,1,31,140,3
+BLACKSTEP,399,399.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,BLACKSTEP,4.0,1,1,1,1,0,0,9,1,0,0,0,31,15,3
+Patche,389,389.0,,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Patche,3.9,0,1,1,1,0,0,6,1,0,0,0,31,100,1
+KSHS,380,380.0,4.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,KSHS,4.0,1,1,1,1,0,0,4,1,0,0,0,31,68,2
+Looks,319,319.0,5.0,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Looks,5.0,1,1,1,1,0,0,5,1,0,0,0,31,80,1
+Women Oversized V Neck T-Shirt | Number Graphic Printed Casual Tee | Cotton Blend Y2K Street Fashion,249,249.0,3.3,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Women,3.3,1,1,1,1,0,0,100,17,0,1,1,31,140,3
+Fabricorn,432,432.0,3.7,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Fabricorn,3.7,1,1,1,1,0,0,9,1,0,0,0,31,44,5
+Zurity,479,479.0,4.1,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Zurity,4.1,1,1,1,1,0,0,6,1,0,0,0,31,148,2
+Max,199,199.0,4.2,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,Max,4.2,1,1,1,1,0,0,3,1,0,0,0,31,87,29
+FLEXIMAA,299,299.0,3.9,Amazon India,womens v neck tshirt,2026-12-05 02:39:59,FLEXIMAA,3.9,1,1,1,1,0,0,8,1,0,0,0,31,39,1
+Max,199,199.0,3.9,Amazon India,womens black tshirt,2026-12-05 02:40:10,Max,3.9,1,1,1,1,0,0,3,1,0,0,0,18,87,29
+CLASSIC TEES,299,299.0,4.0,Amazon India,womens black tshirt,2026-12-05 02:40:10,CLASSIC,4.0,1,1,1,1,0,0,12,2,0,0,0,18,27,9
+Dream Beauty Fashion,204,204.0,3.7,Amazon India,womens black tshirt,2026-12-05 02:40:10,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,18,35,42
+TWIN BIRDS,299,299.0,4.2,Amazon India,womens black tshirt,2026-12-05 02:40:10,TWIN,4.2,1,1,1,1,0,0,10,2,0,0,0,18,127,2
+Dream Beauty Fashion,214,214.0,4.0,Amazon India,womens black tshirt,2026-12-05 02:40:10,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,18,35,42
+MIKRAM,199,199.0,3.5,Amazon India,womens black tshirt,2026-12-05 02:40:10,MIKRAM,3.5,1,1,1,1,0,0,6,1,0,0,0,18,84,6
+Dream Beauty Fashion,249,249.0,3.9,Amazon India,womens black tshirt,2026-12-05 02:40:10,Dream,3.9,1,1,1,1,0,0,20,3,0,0,0,18,35,42
+Max,199,199.0,4.2,Amazon India,womens black tshirt,2026-12-05 02:40:10,Max,4.2,1,1,1,1,0,0,3,1,0,0,0,18,87,29
+Dream Beauty Fashion,199,199.0,4.0,Amazon India,womens black tshirt,2026-12-05 02:40:10,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,18,35,42
+Max,305,305.0,3.9,Amazon India,womens black tshirt,2026-12-05 02:40:10,Max,3.9,1,1,1,1,0,0,3,1,0,0,0,18,87,29
+FYLTR,329,329.0,3.8,Amazon India,womens black tshirt,2026-12-05 02:40:10,FYLTR,3.8,1,1,1,1,0,0,5,1,0,0,0,18,43,1
+JUNEBERRY,429,429.0,3.9,Amazon India,womens black tshirt,2026-12-05 02:40:10,JUNEBERRY,3.9,1,1,1,1,0,0,9,1,0,0,0,18,58,18
+Allen Solly,389,389.0,4.0,Amazon India,womens black tshirt,2026-12-05 02:40:10,Allen,4.0,1,1,1,1,0,0,11,2,0,0,0,18,10,25
+Women's Oversized Printed Cotton T-Shirt | Bio Washed Soft Cotton | Relaxed Fit | Round Neck | Half ,399,399.0,4.0,Amazon India,womens black tshirt,2026-12-05 02:40:10,Women's,4.0,1,1,1,1,0,0,100,18,0,1,1,18,141,8
+Van Heusen,449,449.0,4.1,Amazon India,womens black tshirt,2026-12-05 02:40:10,Van Heusen,4.1,1,1,1,1,0,0,10,2,0,0,0,18,135,25
+Jockey,559,559.0,4.2,Amazon India,womens black tshirt,2026-12-05 02:40:10,Jockey,4.2,1,1,1,1,0,0,6,1,0,0,0,18,63,18
+Women's GOTS Certified 100% Organic Cotton Boxy Fit T-Shirt | Relaxed Crew Neck Short Sleeve Tee | S,399,399.0,5.0,Amazon India,womens black tshirt,2026-12-05 02:40:10,Lee,5.0,1,1,1,1,0,0,100,18,0,1,1,18,76,67
+TQH,284,284.0,3.7,Amazon India,womens black tshirt,2026-12-05 02:40:10,TQH,3.7,1,1,1,1,0,0,3,1,0,0,0,18,126,5
+Women's Cotton T-Shirt | Over Sized Fit Half Sleeve | 100% Cotton Women T Shirt | Aesthetic Summer W,299,299.0,3.8,Amazon India,womens black tshirt,2026-12-05 02:40:10,Lee,3.8,1,1,1,1,0,0,100,19,0,1,0,18,76,67
+London Hills,383,383.0,3.9,Amazon India,womens black tshirt,2026-12-05 02:40:10,London,3.9,1,1,1,1,0,0,12,2,0,0,0,18,79,31
+Dream Beauty Fashion,195,195.0,3.8,Amazon India,womens black tshirt,2026-12-05 02:40:10,Dream,3.8,1,1,1,1,0,0,20,3,0,0,0,18,35,42
+JUNEBERRY,358,358.0,4.0,Amazon India,womens black tshirt,2026-12-05 02:40:10,JUNEBERRY,4.0,1,1,1,1,0,0,9,1,0,0,0,18,58,18
+TQH,265,265.0,3.8,Amazon India,womens black tshirt,2026-12-05 02:40:10,TQH,3.8,1,1,1,1,0,0,3,1,0,0,0,18,126,5
+Fabricorn,402,402.0,4.0,Amazon India,womens black tshirt,2026-12-05 02:40:10,Fabricorn,4.0,1,1,1,1,0,0,9,1,0,0,0,18,44,5
+Max,209,209.0,4.2,Amazon India,womens black tshirt,2026-12-05 02:40:10,Max,4.2,1,1,1,1,0,0,3,1,0,0,0,18,87,29
+Max,199,199.0,3.9,Amazon India,womens white tshirt,2026-12-05 02:40:20,Max,3.9,1,1,1,1,0,0,3,1,0,0,0,32,87,29
+Allen Solly,381,381.0,4.0,Amazon India,womens white tshirt,2026-12-05 02:40:20,Allen,4.0,1,1,1,1,0,0,11,2,0,0,0,32,10,25
+CLASSIC TEES,299,299.0,4.0,Amazon India,womens white tshirt,2026-12-05 02:40:20,CLASSIC,4.0,1,1,1,1,0,0,12,2,0,0,0,32,27,9
+Women's Cotton T-Shirt | Over Sized Fit Half Sleeve | 100% Cotton Women T Shirt | Aesthetic Summer W,269,269.0,3.8,Amazon India,womens white tshirt,2026-12-05 02:40:20,Lee,3.8,1,1,1,1,0,0,100,19,0,1,0,32,76,67
+Dream Beauty Fashion,192,192.0,3.8,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,3.8,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+Dream Beauty Fashion,219,219.0,3.9,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,3.9,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+TWIN BIRDS,299,299.0,4.2,Amazon India,womens white tshirt,2026-12-05 02:40:20,TWIN,4.2,1,1,1,1,0,0,10,2,0,0,0,32,127,2
+Dream Beauty Fashion,199,199.0,4.0,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+London Hills,383,383.0,3.9,Amazon India,womens white tshirt,2026-12-05 02:40:20,London,3.9,1,1,1,1,0,0,12,2,0,0,0,32,79,31
+Dream Beauty Fashion,214,214.0,3.7,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+Bewakoof,377,377.0,4.0,Amazon India,womens white tshirt,2026-12-05 02:40:20,Bewakoof,4.0,1,1,1,1,0,0,8,1,0,0,0,32,19,6
+Dream Beauty Fashion,214,214.0,4.0,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+Dream Beauty Fashion,222,222.0,4.0,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,4.0,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+JUNEBERRY,356,356.0,4.0,Amazon India,womens white tshirt,2026-12-05 02:40:20,JUNEBERRY,4.0,1,1,1,1,0,0,9,1,0,0,0,32,58,18
+Dream Beauty Fashion,198,198.0,3.6,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,3.6,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+Dream Beauty Fashion,243,243.0,3.7,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+Round Neck T-Shirt Top for Women | Combed Bio-Washed Ring Spun Cotton | Plain | Short Sleeves,369,369.0,4.3,Amazon India,womens white tshirt,2026-12-05 02:40:20,Lee,4.3,1,1,1,1,0,0,93,17,0,1,0,32,76,67
+Jawdrobe,384,384.0,3.9,Amazon India,womens white tshirt,2026-12-05 02:40:20,Jawdrobe,3.9,1,1,1,1,0,0,8,1,0,0,0,32,62,11
+Dream Beauty Fashion,178,178.0,3.4,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,3.4,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+Unisex Plain Casual Half Sleeve Round Neck T-Shirt | Comfortable Crew Neck Cotton T-Shirt | Classic ,103,103.0,5.0,Amazon India,womens white tshirt,2026-12-05 02:40:20,Lee,5.0,1,1,1,1,0,0,100,16,0,1,0,32,76,67
+Jawdrobe,399,399.0,4.0,Amazon India,womens white tshirt,2026-12-05 02:40:20,Jawdrobe,4.0,1,1,1,1,0,0,8,1,0,0,0,32,62,11
+JUNEBERRY,399,399.0,3.8,Amazon India,womens white tshirt,2026-12-05 02:40:20,JUNEBERRY,3.8,1,1,1,1,0,0,9,1,0,0,0,32,58,18
+Jawdrobe,399,399.0,3.9,Amazon India,womens white tshirt,2026-12-05 02:40:20,Jawdrobe,3.9,1,1,1,1,0,0,8,1,0,0,0,32,62,11
+Dream Beauty Fashion,226,226.0,3.7,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,3.7,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+Dream Beauty Fashion,234,234.0,3.8,Amazon India,womens white tshirt,2026-12-05 02:40:20,Dream,3.8,1,1,1,1,0,0,20,3,0,0,0,32,35,42
+Men Regular Fit Colorblock Raglan Hoodie || Hoodie for Men,499,499.0,3.5,Amazon India,mens hoodies,2026-12-05 02:40:32,Men,3.5,1,0,1,0,0,0,58,10,0,0,1,6,88,1
+TAGAS,699,699.0,3.6,Amazon India,mens hoodies,2026-12-05 02:40:32,Tagas,3.6,1,0,1,0,0,0,5,1,0,0,0,6,128,24
+TAGAS,559,559.0,4.1,Amazon India,mens hoodies,2026-12-05 02:40:32,Tagas,4.1,1,0,1,0,0,0,5,1,0,0,0,6,128,24
+Allen Solly,"1,307",1307.0,3.9,Amazon India,mens hoodies,2026-12-05 02:40:32,Allen,3.9,1,0,1,0,0,0,11,2,0,0,0,6,10,25
+Men's Print Hooded Sweatshirt | Fleece Hoodie with Pocket | Full Sleeve Pullover Hoodie for Winter &,499,499.0,,Amazon India,mens hoodies,2026-12-05 02:40:32,Lee,3.9,0,0,1,0,0,0,100,17,0,0,0,6,76,67
+The Modern Soul,474,474.0,3.8,Amazon India,mens hoodies,2026-12-05 02:40:32,The,3.8,1,0,1,0,0,0,15,3,0,0,0,6,129,7
+TAGAS,649,649.0,3.9,Amazon India,mens hoodies,2026-12-05 02:40:32,Tagas,3.9,1,0,1,0,0,0,5,1,0,0,0,6,128,24
+JVX,349,349.0,3.4,Amazon India,mens hoodies,2026-12-05 02:40:32,JVX,3.4,1,0,1,0,0,0,3,1,0,0,0,6,60,6
+FN3,426,426.0,3.8,Amazon India,mens hoodies,2026-12-05 02:40:32,FN3,3.8,1,0,1,0,0,0,3,1,0,0,0,6,40,1
+Alan Jones Clothing,616,616.0,3.9,Amazon India,mens hoodies,2026-12-05 02:40:32,Jones,3.9,1,0,1,0,0,0,19,3,0,0,0,6,64,6
+Lymio,579,579.0,4.4,Amazon India,mens hoodies,2026-12-05 02:40:32,Lymio,4.4,1,0,1,0,0,0,5,1,0,0,0,6,83,11
+Boldfit,799,799.0,4.0,Amazon India,mens hoodies,2026-12-05 02:40:32,Boldfit,4.0,1,0,1,0,0,0,7,1,0,0,0,6,22,13
+Boldfit,799,799.0,4.0,Amazon India,mens hoodies,2026-12-05 02:40:32,Boldfit,4.0,1,0,1,0,0,0,7,1,0,0,0,6,22,13
+JVX,449,449.0,3.8,Amazon India,mens hoodies,2026-12-05 02:40:32,JVX,3.8,1,0,1,0,0,0,3,1,0,0,0,6,60,6
+TAGDO,584,584.0,3.6,Amazon India,mens hoodies,2026-12-05 02:40:32,TAGDO,3.6,1,0,1,0,0,0,5,1,0,0,0,6,122,2
+Lymio,649,649.0,4.7,Amazon India,mens hoodies,2026-12-05 02:40:32,Lymio,4.7,1,0,1,0,0,0,5,1,0,0,0,6,83,11
+QNIM,649,649.0,5.0,Amazon India,mens hoodies,2026-12-05 02:40:32,QNIM,5.0,1,0,1,0,0,0,4,1,0,0,0,6,107,3
+TAGAS,529,529.0,3.8,Amazon India,mens hoodies,2026-12-05 02:40:32,Tagas,3.8,1,0,1,0,0,0,5,1,0,0,0,6,128,24
+TAGAS,659,659.0,4.2,Amazon India,mens hoodies,2026-12-05 02:40:32,Tagas,4.2,1,0,1,0,0,0,5,1,0,0,0,6,128,24
+Lymio,699,699.0,4.0,Amazon India,mens hoodies,2026-12-05 02:40:32,Lymio,4.0,1,0,1,0,0,0,5,1,0,0,0,6,83,11
+"Spider Graphic Printed Pullover Hoodie with Kangaroo Pocket, Drawstring Hood & Full Sleeves",499,499.0,3.0,Amazon India,mens hoodies,2026-12-05 02:40:32,Lee,3.0,1,0,1,0,0,0,91,13,0,0,0,6,76,67
+Alan Jones Clothing,617,617.0,3.9,Amazon India,mens hoodies,2026-12-05 02:40:32,Jones,3.9,1,0,1,0,0,0,19,3,0,0,0,6,64,6
+Lymio,629,629.0,3.9,Amazon India,mens hoodies,2026-12-05 02:40:32,Lymio,3.9,1,0,1,0,0,0,5,1,0,0,0,6,83,11
+PROSHARX,759,759.0,4.7,Amazon India,mens hoodies,2026-12-05 02:40:32,PROSHARX,4.7,1,0,1,0,0,0,8,1,1,0,0,6,99,2
+Casual Solid Full Sleeves Stylish Winter Hooded Neck Fleece Zipper Hoodie for Women,499,499.0,3.8,Amazon India,womens hoodies,2026-12-05 02:40:43,Lee,3.8,1,0,1,1,0,0,83,13,0,0,0,24,76,67
+Alan Jones Clothing,688,688.0,4.1,Amazon India,womens hoodies,2026-12-05 02:40:43,Jones,4.1,1,0,1,1,0,0,19,3,0,0,0,24,64,6
+Casual Solid Full Sleeves Women Stylish Hooded Neck Fleece Zipper Hoodie for Winter,490,490.0,3.8,Amazon India,womens hoodies,2026-12-05 02:40:43,Lee,3.8,1,0,1,1,0,0,83,13,0,0,0,24,76,67
+FUNKY MONKEY,699,699.0,4.1,Amazon India,womens hoodies,2026-12-05 02:40:43,FUNKY,4.1,1,0,1,1,0,0,12,2,0,0,0,24,42,2
+Fleece Solid Long Hooded Neck Hoodie Zipper Crop Jacket for Women's,499,499.0,4.0,Amazon India,womens hoodies,2026-12-05 02:40:43,Lee,4.0,1,0,1,1,0,0,67,11,0,0,0,24,76,67
+Celary,639,639.0,4.2,Amazon India,womens hoodies,2026-12-05 02:40:43,Celary,4.2,1,0,1,1,0,0,6,1,0,0,0,24,28,2
+TAGAS,479,479.0,4.0,Amazon India,womens hoodies,2026-12-05 02:40:43,Tagas,4.0,1,0,1,1,0,0,5,1,0,0,0,24,128,24
+Zurity,679,679.0,4.9,Amazon India,womens hoodies,2026-12-05 02:40:43,Zurity,4.9,1,0,1,1,0,0,6,1,0,0,0,24,148,2
+TAGAS,589,589.0,4.0,Amazon India,womens hoodies,2026-12-05 02:40:43,Tagas,4.0,1,0,1,1,0,0,5,1,0,0,0,24,128,24
+ADBUCKS,710,710.0,3.8,Amazon India,womens hoodies,2026-12-05 02:40:43,ADBUCKS,3.8,1,0,1,1,0,0,7,1,0,0,0,24,0,2
+TAGAS,649,649.0,4.5,Amazon India,womens hoodies,2026-12-05 02:40:43,Tagas,4.5,1,0,1,1,0,0,5,1,0,0,0,24,128,24
+JUNEBERRY,568,568.0,3.9,Amazon India,womens hoodies,2026-12-05 02:40:43,JUNEBERRY,3.9,1,0,1,1,0,0,9,1,0,0,0,24,58,18
+Irana,489,489.0,5.0,Amazon India,womens hoodies,2026-12-05 02:40:43,Irana,5.0,1,0,1,1,0,0,5,1,0,0,0,24,55,1
+Celary,659,659.0,4.2,Amazon India,womens hoodies,2026-12-05 02:40:43,Celary,4.2,1,0,1,1,0,0,6,1,0,0,0,24,28,2
+DRAXSTAR,449,449.0,3.4,Amazon India,womens hoodies,2026-12-05 02:40:43,DRAXSTAR,3.4,1,0,1,1,0,0,8,1,0,0,0,24,32,2
+TAGAS,669,669.0,4.3,Amazon India,womens hoodies,2026-12-05 02:40:43,Tagas,4.3,1,0,1,1,0,0,5,1,0,0,0,24,128,24
+Imsa Moda,467,467.0,3.8,Amazon India,womens hoodies,2026-12-05 02:40:43,Imsa,3.8,1,0,1,1,0,0,9,2,0,0,0,24,53,7
+TAGAS,499,499.0,4.0,Amazon India,womens hoodies,2026-12-05 02:40:43,Tagas,4.0,1,0,1,1,0,0,5,1,0,0,0,24,128,24
+Boldfit,799,799.0,4.3,Amazon India,womens hoodies,2026-12-05 02:40:43,Boldfit,4.3,1,0,1,1,0,0,7,1,0,0,0,24,22,13
+O3e,599,599.0,4.6,Amazon India,womens hoodies,2026-12-05 02:40:43,O3e,4.6,1,0,1,1,0,0,3,1,0,0,0,24,97,4
+TAGAS,639,639.0,4.5,Amazon India,womens hoodies,2026-12-05 02:40:43,Tagas,4.5,1,0,1,1,0,0,5,1,0,0,0,24,128,24
+FUNKY MONKEY,799,799.0,4.1,Amazon India,womens hoodies,2026-12-05 02:40:43,FUNKY,4.1,1,0,1,1,0,0,12,2,0,0,0,24,42,2
+Aesthetic Sweatshirt Women,499,499.0,,Amazon India,womens hoodies,2026-12-05 02:40:43,Aesthetic,3.9,0,0,1,1,0,0,26,3,0,0,0,24,8,1
+Alan Jones Clothing,688,688.0,4.1,Amazon India,womens hoodies,2026-12-05 02:40:43,Jones,4.1,1,0,1,1,0,0,19,3,0,0,0,24,64,6
+Men's Solid Quarter Zip Sweatshirt | Stand Collar Pullover Sweatshirt | Full Sleeve Casual Winter We,489,489.0,3.2,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Lee,3.2,1,1,1,0,0,0,100,16,0,0,0,15,76,67
+Wear lusso,742,742.0,3.0,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Wear,3.0,1,1,1,0,0,0,10,2,0,0,0,15,138,1
+TAGAS,569,569.0,4.0,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Tagas,4.0,1,1,1,0,0,0,5,1,0,0,0,15,128,24
+JVX,449,449.0,3.8,Amazon India,mens sweatshirt,2026-12-05 02:40:56,JVX,3.8,1,1,1,0,0,0,3,1,0,0,0,15,60,6
+Lymio,579,579.0,4.4,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Lymio,4.4,1,1,1,0,0,0,5,1,0,0,0,15,83,11
+The Modern Soul,599,599.0,3.2,Amazon India,mens sweatshirt,2026-12-05 02:40:56,The,3.2,1,1,1,0,0,0,15,3,0,0,0,15,129,7
+NINQ,449,449.0,,Amazon India,mens sweatshirt,2026-12-05 02:40:56,NINQ,3.9,0,1,1,0,0,0,4,1,0,0,0,15,91,1
+JVX,449,449.0,3.8,Amazon India,mens sweatshirt,2026-12-05 02:40:56,JVX,3.8,1,1,1,0,0,0,3,1,0,0,0,15,60,6
+Alan Jones Clothing,616,616.0,3.9,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Jones,3.9,1,1,1,0,0,0,19,3,0,0,0,15,64,6
+TAGAS,579,579.0,3.8,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Tagas,3.8,1,1,1,0,0,0,5,1,0,0,0,15,128,24
+Men's Printed Sweatshirt for Winter | Cotton Fleece Round Neck Pullover | Full Sleeve Casual Sweatsh,669,669.0,4.5,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Lee,4.5,1,1,1,0,0,0,100,16,0,1,0,15,76,67
+TAGAS,559,559.0,4.1,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Tagas,4.1,1,1,1,0,0,0,5,1,0,0,0,15,128,24
+PROSHARX,699,699.0,4.8,Amazon India,mens sweatshirt,2026-12-05 02:40:56,PROSHARX,4.8,1,1,1,0,0,0,8,1,1,0,0,15,99,2
+Trillion,499,499.0,3.9,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Trillion,3.9,1,1,1,0,0,0,8,1,0,0,0,15,132,1
+Men's Solid Quarter Zip Sweatshirt | Stand Collar Pullover Sweatshirt | Full Sleeve Casual Winter We,489,489.0,3.2,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Lee,3.2,1,1,1,0,0,0,100,16,0,0,0,15,76,67
+SMOWKLY,664,664.0,4.2,Amazon India,mens sweatshirt,2026-12-05 02:40:56,SMOWKLY,4.2,1,1,1,0,0,0,7,1,0,0,0,15,112,1
+Allen Solly,866,866.0,4.0,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Allen,4.0,1,1,1,0,0,0,11,2,0,0,0,15,10,25
+Mack Jonney,599,599.0,3.4,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Mack,3.4,1,1,1,0,0,0,11,2,0,0,0,15,85,2
+Deniklo,379,379.0,3.7,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Deniklo,3.7,1,1,1,0,0,0,7,1,0,0,0,15,33,1
+Amazon Brand - Symbol,499,499.0,4.0,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Amazon,4.0,1,1,1,0,0,0,21,4,0,0,0,15,12,19
+TAGAS,579,579.0,4.1,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Tagas,4.1,1,1,1,0,0,0,5,1,0,0,0,15,128,24
+Boldfit,681,681.0,3.9,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Boldfit,3.9,1,1,1,0,0,0,7,1,0,0,0,15,22,13
+Red Tape,567,567.0,3.0,Amazon India,mens sweatshirt,2026-12-05 02:40:56,Red,3.0,1,1,1,0,0,0,8,2,0,0,0,15,110,1
+JVX,349,349.0,3.4,Amazon India,mens sweatshirt,2026-12-05 02:40:56,JVX,3.4,1,1,1,0,0,0,3,1,0,0,0,15,60,6
+Pivl,589,589.0,4.9,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Pivl,4.9,1,1,1,1,0,0,4,1,0,0,0,30,104,1
+Alan Jones Clothing,688,688.0,4.1,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Jones,4.1,1,1,1,1,0,0,19,3,0,0,0,30,64,6
+Allen Solly,"1,058",1058.0,4.1,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Allen,4.1,1,1,1,1,0,0,11,2,0,0,0,30,10,25
+DRAXSTAR,449,449.0,3.4,Amazon India,womens sweatshirt,2026-12-05 02:41:05,DRAXSTAR,3.4,1,1,1,1,0,0,8,1,0,0,0,30,32,2
+Women's Plain Cotton Fleece Collar Zip Neck Sweatshirt | Full Sleeve Casual Winter Pullover | Comfor,449,449.0,,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Lee,3.9,0,1,1,1,0,0,100,16,0,1,0,30,76,67
+TAGAS,619,619.0,3.9,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Tagas,3.9,1,1,1,1,0,0,5,1,0,0,0,30,128,24
+LEOTUDE,469,469.0,3.8,Amazon India,womens sweatshirt,2026-12-05 02:41:05,LEOTUDE,3.8,1,1,1,1,0,0,7,1,0,0,0,30,73,43
+GRECIILOOKS,469,469.0,4.3,Amazon India,womens sweatshirt,2026-12-05 02:41:05,GRECIILOOKS,4.3,1,1,1,1,0,0,11,1,0,0,0,30,47,4
+Allen Solly,"1,011.",1011.0,4.1,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Allen,4.1,1,1,1,1,0,0,11,2,0,0,0,30,10,25
+TAGAS,559,559.0,3.5,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Tagas,3.5,1,1,1,1,0,0,5,1,0,0,0,30,128,24
+TAGAS,589,589.0,4.0,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Tagas,4.0,1,1,1,1,0,0,5,1,0,0,0,30,128,24
+TAGAS,439,439.0,4.1,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Tagas,4.1,1,1,1,1,0,0,5,1,0,0,0,30,128,24
+Allen Solly,"1,058",1058.0,4.1,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Allen,4.1,1,1,1,1,0,0,11,2,0,0,0,30,10,25
+adidas,"1,125",1125.0,4.8,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Adidas,4.8,1,1,1,1,0,0,6,1,0,0,0,30,7,3
+Imsa Moda,499,499.0,3.8,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Imsa,3.8,1,1,1,1,0,0,9,2,0,0,0,30,53,7
+Boldfit,799,799.0,4.3,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Boldfit,4.3,1,1,1,1,0,0,7,1,0,0,0,30,22,13
+Allen Solly,"1,059",1059.0,4.1,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Allen,4.1,1,1,1,1,0,0,11,2,0,0,0,30,10,25
+Allen Solly,"1,179",1179.0,4.4,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Allen,4.4,1,1,1,1,0,0,11,2,0,0,0,30,10,25
+KOTTY,409,409.0,3.9,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Kotty,3.9,1,1,1,1,0,0,5,1,0,0,0,30,70,2
+Mack Jonney,499,499.0,3.6,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Mack,3.6,1,1,1,1,0,0,11,2,0,0,0,30,85,2
+ADBUCKS,680,680.0,3.9,Amazon India,womens sweatshirt,2026-12-05 02:41:05,ADBUCKS,3.9,1,1,1,1,0,0,7,1,0,0,0,30,0,2
+TAGAS,499,499.0,4.0,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Tagas,4.0,1,1,1,1,0,0,5,1,0,0,0,30,128,24
+TAGAS,429,429.0,3.7,Amazon India,womens sweatshirt,2026-12-05 02:41:05,Tagas,3.7,1,1,1,1,0,0,5,1,0,0,0,30,128,24
+BLACKSTEP,999,999.0,4.0,Amazon India,womens sweatshirt,2026-12-05 02:41:05,BLACKSTEP,4.0,1,1,1,1,0,0,9,1,0,0,0,30,15,3
+The Souled Store,"1,699",1699.0,4.0,Amazon India,womens sweatshirt,2026-12-05 02:41:05,The,4.0,1,1,1,1,0,0,16,3,0,0,0,30,129,7
+THE INDIAN GARAGE CO,479,479.0,4.1,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,THE,4.1,1,0,1,0,0,0,20,4,0,0,0,13,125,6
+THE INDIAN GARAGE CO,479,479.0,3.6,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,THE,3.6,1,0,1,0,0,0,20,4,0,0,0,13,125,6
+Urbano Fashion,569,569.0,3.6,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Urban,3.6,1,0,1,0,0,0,14,2,0,0,0,13,134,13
+Urbano Fashion,590,590.0,3.6,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Urban,3.6,1,0,1,0,0,0,14,2,0,0,0,13,134,13
+Louis Philippe,"1,195",1195.0,3.8,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Louis,3.8,1,0,1,0,0,0,14,2,0,0,0,13,81,8
+Urbano Fashion,550,550.0,3.6,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Urban,3.6,1,0,1,0,0,0,14,2,0,0,0,13,134,13
+London Hills,799,799.0,3.5,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,London,3.5,1,0,1,0,0,0,12,2,0,0,0,13,79,31
+Peter England,918,918.0,3.8,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Peter,3.8,1,0,1,0,0,0,13,2,0,0,0,13,102,12
+Levi's,"1,484",1484.0,3.8,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Levi,3.8,1,0,1,0,0,0,6,1,0,0,0,13,78,15
+Urbano Fashion,627,627.0,3.6,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Urban,3.6,1,0,1,0,0,0,14,2,0,0,0,13,134,13
+Louis Philippe,"1,227",1227.0,3.8,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Louis,3.8,1,0,1,0,0,0,14,2,0,0,0,13,81,8
+Louis Philippe,"1,490",1490.0,3.8,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Louis,3.8,1,0,1,0,0,0,14,2,0,0,0,13,81,8
+THE INDIAN GARAGE CO,752,752.0,4.2,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,THE,4.2,1,0,1,0,0,0,20,4,0,0,0,13,125,6
+Urbano Fashion,639,639.0,3.6,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Urban,3.6,1,0,1,0,0,0,14,2,0,0,0,13,134,13
+Louis Philippe,"1,065",1065.0,3.8,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Louis,3.8,1,0,1,0,0,0,14,2,0,0,0,13,81,8
+Levi's,899,899.0,3.8,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Levi,3.8,1,0,1,0,0,0,6,1,0,0,0,13,78,15
+Max,539,539.0,3.7,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Max,3.7,1,0,1,0,0,0,3,1,0,0,0,13,87,29
+THE INDIAN GARAGE CO,918,918.0,3.9,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,THE,3.9,1,0,1,0,0,0,20,4,0,0,0,13,125,6
+Levi's,"1,259",1259.0,3.8,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Levi,3.8,1,0,1,0,0,0,6,1,0,0,0,13,78,15
+Pepe Jeans,"1,061",1061.0,3.5,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Pepe,3.5,1,0,1,0,0,0,10,2,0,0,0,13,101,5
+WROGN,"1,187",1187.0,3.5,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Wrogn,3.5,1,0,1,0,0,0,5,1,0,0,0,13,144,1
+Peter England,"1,533",1533.0,5.0,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Peter,5.0,1,0,1,0,0,0,13,2,0,0,0,13,102,12
+Thomas Scott,579,579.0,3.7,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Thomas,3.7,1,0,1,0,0,0,12,2,0,0,0,13,130,4
+Levi's,"1,259",1259.0,3.8,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Levi,3.8,1,0,1,0,0,0,6,1,0,0,0,13,78,15
+Urbano Fashion,587,587.0,3.8,Amazon India,mens slim fit jeans,2026-12-05 02:41:19,Urban,3.8,1,0,1,0,0,0,14,2,0,0,0,13,134,13
+DEELMO,499,499.0,4.5,Amazon India,mens casual shirts,2026-12-05 02:41:33,DEELMO,4.5,1,0,1,0,0,0,6,1,0,0,0,1,30,7
+Symbol Premium,"1,099",1099.0,4.0,Amazon India,mens casual shirts,2026-12-05 02:41:33,Symbol,4.0,1,0,1,0,0,0,14,2,1,0,0,1,119,3
+Thomas Scott,599,599.0,3.8,Amazon India,mens casual shirts,2026-12-05 02:41:33,Thomas,3.8,1,0,1,0,0,0,12,2,0,0,0,1,130,4
+Thomas Scott,581,581.0,3.8,Amazon India,mens casual shirts,2026-12-05 02:41:33,Thomas,3.8,1,0,1,0,0,0,12,2,0,0,0,1,130,4
+Diverse,459,459.0,3.7,Amazon India,mens casual shirts,2026-12-05 02:41:33,Diverse,3.7,1,0,1,0,0,0,7,1,0,0,0,1,34,1
+DEEMOON,470,470.0,3.6,Amazon India,mens casual shirts,2026-12-05 02:41:33,DEEMOON,3.6,1,0,1,0,0,0,7,1,0,0,0,1,31,2
+DEELMO,470,470.0,3.6,Amazon India,mens casual shirts,2026-12-05 02:41:33,DEELMO,3.6,1,0,1,0,0,0,6,1,0,0,0,1,30,7
+U TURN,378,378.0,3.5,Amazon India,mens casual shirts,2026-12-05 02:41:33,U,3.5,1,0,1,0,0,0,6,2,0,0,0,1,133,3
+Men Regular Fit Solid Cotton Blend Full Sleeves Spread Collar Button Down Casual Shirt,399,399.0,5.0,Amazon India,mens casual shirts,2026-12-05 02:41:33,Lee,5.0,1,0,1,0,0,0,86,14,0,1,1,1,76,67
+U TURN,378,378.0,3.5,Amazon India,mens casual shirts,2026-12-05 02:41:33,U,3.5,1,0,1,0,0,0,6,2,0,0,0,1,133,3
+CB-COLEBROOK,470,470.0,3.7,Amazon India,mens casual shirts,2026-12-05 02:41:33,CB-COLEBROOK,3.7,1,0,1,0,0,0,12,1,0,0,0,1,25,4
+Men's Striped Shirt | Cotton Blend Full Sleeve Casual Button Down | Regular Fit Vertical Stripe Shir,499,499.0,4.6,Amazon India,mens casual shirts,2026-12-05 02:41:33,Lee,4.6,1,0,1,0,0,0,100,17,0,1,1,1,76,67
+Thomas Scott,539,539.0,4.0,Amazon India,mens casual shirts,2026-12-05 02:41:33,Thomas,4.0,1,0,1,0,0,0,12,2,0,0,0,1,130,4
+FINIVO FASHION,499,499.0,3.8,Amazon India,mens casual shirts,2026-12-05 02:41:33,FINIVO,3.8,1,0,1,0,0,0,14,2,0,0,0,1,37,3
+DEELMO,470,470.0,3.8,Amazon India,mens casual shirts,2026-12-05 02:41:33,DEELMO,3.8,1,0,1,0,0,0,6,1,0,0,0,1,30,7
+Youth First Men's Cotton Blend Casual Shirt for Men | Regular Fit Solid Full Sleeve | Soft Comfortab,227,227.0,3.3,Amazon India,mens casual shirts,2026-12-05 02:41:33,Lee,3.3,1,0,1,0,0,0,100,18,0,1,1,1,76,67
+Men's Brown Solid Full Sleeve Casual Shirt with Chest Pocket,299,299.0,3.6,Amazon India,mens casual shirts,2026-12-05 02:41:33,Lee,3.6,1,0,1,0,0,0,60,10,0,0,0,1,76,67
+CB-COLEBROOK,469,469.0,3.5,Amazon India,mens casual shirts,2026-12-05 02:41:33,CB-COLEBROOK,3.5,1,0,1,0,0,0,12,1,0,0,0,1,25,4
+"Men’s Full Sleeve Plain Shirt, Cotton Regular Fit Formal Shirts for Men, Casual Stylish Shirt for Ma",379,379.0,3.7,Amazon India,mens casual shirts,2026-12-05 02:41:33,Lee,3.7,1,0,1,0,0,0,100,17,0,1,1,1,76,67
+THE INDIAN GARAGE CO,408,408.0,3.7,Amazon India,mens casual shirts,2026-12-05 02:41:33,THE,3.7,1,0,1,0,0,0,20,4,0,0,0,1,125,6
+DEELMO,470,470.0,3.7,Amazon India,mens casual shirts,2026-12-05 02:41:33,DEELMO,3.7,1,0,1,0,0,0,6,1,0,0,0,1,30,7
+FINAXO FASHION,470,470.0,3.8,Amazon India,mens casual shirts,2026-12-05 02:41:33,FINAXO,3.8,1,0,1,0,0,0,14,2,0,0,0,1,36,1
+DEELMO,470,470.0,3.8,Amazon India,mens casual shirts,2026-12-05 02:41:33,DEELMO,3.8,1,0,1,0,0,0,6,1,0,0,0,1,30,7
+Allen Solly,491,491.0,4.1,Amazon India,mens casual shirts,2026-12-05 02:41:33,Allen,4.1,1,0,1,0,0,0,11,2,0,0,0,1,10,25
+Majestic Man,563,563.0,4.0,Amazon India,mens casual shirts,2026-12-05 02:41:33,Majestic,4.0,1,0,1,0,0,0,12,2,0,0,0,1,86,4
+Nifty,662,662.0,3.8,Amazon India,womens jeans,2026-12-05 02:41:44,Nifty,3.8,1,0,1,1,0,0,5,1,0,0,0,25,95,6
+Wide Leg Jeans for Women | Relaxed Baggy | Korean Jeans for Woman,499,499.0,4.5,Amazon India,womens jeans,2026-12-05 02:41:44,Wide,4.5,1,0,1,1,0,0,65,13,0,0,1,25,139,2
+London Hills,919,919.0,3.8,Amazon India,womens jeans,2026-12-05 02:41:44,London,3.8,1,0,1,1,0,0,12,2,0,0,0,25,79,31
+Nifty,662,662.0,3.8,Amazon India,womens jeans,2026-12-05 02:41:44,Nifty,3.8,1,0,1,1,0,0,5,1,0,0,0,25,95,6
+Nifty,664,664.0,3.8,Amazon India,womens jeans,2026-12-05 02:41:44,Nifty,3.8,1,0,1,1,0,0,5,1,0,0,0,25,95,6
+Nifty,525,525.0,3.8,Amazon India,womens jeans,2026-12-05 02:41:44,Nifty,3.8,1,0,1,1,0,0,5,1,0,0,0,25,95,6
+Womens High Waist Denim Jeans | Stretchable Slim Fit Casual Denim Pants for Office College & Regular,499,499.0,3.6,Amazon India,womens jeans,2026-12-05 02:41:44,Womens,3.6,1,0,1,1,0,0,100,17,0,0,1,25,142,1
+Wide Leg Jeans for Women | Relaxed Baggy | Korean Jeans for Woman,499,499.0,4.5,Amazon India,womens jeans,2026-12-05 02:41:44,Wide,4.5,1,0,1,1,0,0,65,13,0,0,1,25,139,2
+Levi's,837,837.0,4.0,Amazon India,womens jeans,2026-12-05 02:41:44,Levi,4.0,1,0,1,1,0,0,6,1,0,0,0,25,78,15
+Women’s High Waist Wide Leg | Light Blue Denim Loose Fit Palazzo Jeans for Women | Relaxed Straight ,499,499.0,2.8,Amazon India,womens jeans,2026-12-05 02:41:44,Women’s,2.8,1,0,1,1,0,0,100,18,0,0,1,25,143,2
+Amazon Brand - INKAST,619,619.0,4.0,Amazon India,womens jeans,2026-12-05 02:41:44,Amazon,4.0,1,0,1,1,0,0,21,4,0,0,0,25,12,19
+Levi's,"1,246",1246.0,4.0,Amazon India,womens jeans,2026-12-05 02:41:44,Levi,4.0,1,0,1,1,0,0,6,1,0,0,0,25,78,15
+Nifty,496,496.0,3.8,Amazon India,womens jeans,2026-12-05 02:41:44,Nifty,3.8,1,0,1,1,0,0,5,1,0,0,0,25,95,6
+TAGAS,699,699.0,3.6,Amazon India,womens jeans,2026-12-05 02:41:44,Tagas,3.6,1,0,1,1,0,0,5,1,0,0,0,25,128,24
+U.S. POLO ASSN.,"1,439",1439.0,4.1,Amazon India,womens jeans,2026-12-05 02:41:44,Polo,4.1,1,0,1,1,0,0,15,3,0,0,0,25,105,23
+Levi's,"1,329",1329.0,3.9,Amazon India,womens jeans,2026-12-05 02:41:44,Levi,3.9,1,0,1,1,0,0,6,1,0,0,0,25,78,15
+TAGAS,669,669.0,3.5,Amazon India,womens jeans,2026-12-05 02:41:44,Tagas,3.5,1,0,1,1,0,0,5,1,0,0,0,25,128,24
+Miss Chase A+,748,748.0,4.1,Amazon India,womens jeans,2026-12-05 02:41:44,Miss,4.1,1,0,1,1,0,0,13,3,0,0,0,25,90,1
+Baggy Jeans for Women | Woman High Waist Wide Leg Trendy Pants | Woman Denim Loose Fit Jeans | Women,779,779.0,4.7,Amazon India,womens jeans,2026-12-05 02:41:44,Baggy,4.7,1,0,1,1,0,0,100,20,0,0,0,25,17,1
+Ben Martin,799,799.0,3.7,Amazon India,womens jeans,2026-12-05 02:41:44,Ben,3.7,1,0,1,1,0,0,10,2,0,0,0,25,18,1
+KOTTY,479,479.0,3.8,Amazon India,womens jeans,2026-12-05 02:41:44,Kotty,3.8,1,0,1,1,0,0,5,1,0,0,0,25,70,2
+Nifty,664,664.0,3.8,Amazon India,womens jeans,2026-12-05 02:41:44,Nifty,3.8,1,0,1,1,0,0,5,1,0,0,0,25,95,6
+U.S. POLO ASSN.,"1,175",1175.0,3.7,Amazon India,womens jeans,2026-12-05 02:41:44,Polo,3.7,1,0,1,1,0,0,15,3,0,0,0,25,105,23
+Amazon Brand - INKAST,618,618.0,4.0,Amazon India,womens jeans,2026-12-05 02:41:44,Amazon,4.0,1,0,1,1,0,0,21,4,0,0,0,25,12,19
+Amazon Brand - Symbol,649,649.0,3.7,Amazon India,womens jeans,2026-12-05 02:41:44,Amazon,3.7,1,0,1,1,0,0,21,4,0,0,0,25,12,19
+RIEKA,657.,657.0,4.0,Amazon India,womens casual top,2026-12-05 02:41:58,RIEKA,4.0,1,0,1,1,0,0,5,1,0,0,0,19,108,5
+Dream Beauty Fashion,219,219.0,3.9,Amazon India,womens casual top,2026-12-05 02:41:58,Dream,3.9,1,0,1,1,0,0,20,3,0,0,0,19,35,42
+RIEKA,657.,657.0,4.0,Amazon India,womens casual top,2026-12-05 02:41:58,RIEKA,4.0,1,0,1,1,0,0,5,1,0,0,0,19,108,5
+LITZO,459,459.0,3.6,Amazon India,womens casual top,2026-12-05 02:41:58,LITZO,3.6,1,0,1,1,0,0,5,1,0,0,0,19,74,2
+Dream Beauty Fashion,199,199.0,4.0,Amazon India,womens casual top,2026-12-05 02:41:58,Dream,4.0,1,0,1,1,0,0,20,3,0,0,0,19,35,42
+TADKEE,473,473.0,3.2,Amazon India,womens casual top,2026-12-05 02:41:58,TADKEE,3.2,1,0,1,1,0,0,6,1,0,0,0,19,121,1
+RIEKA,657.,657.0,3.8,Amazon India,womens casual top,2026-12-05 02:41:58,RIEKA,3.8,1,0,1,1,0,0,5,1,0,0,0,19,108,5
+Dream Beauty Fashion,214,214.0,4.0,Amazon India,womens casual top,2026-12-05 02:41:58,Dream,4.0,1,0,1,1,0,0,20,3,0,0,0,19,35,42
+Gufrina,422,422.0,3.4,Amazon India,womens casual top,2026-12-05 02:41:58,Gufrina,3.4,1,0,1,1,0,0,7,1,0,0,0,19,50,1
+TAGDO,629,629.0,3.4,Amazon India,womens casual top,2026-12-05 02:41:58,TAGDO,3.4,1,0,1,1,0,0,5,1,0,0,0,19,122,2
+Women’s Polo T-Shirt | Long Sleeve Casual T-Shirt for Womens || Soft Comfortable Korean Style Trendy,316,316.0,3.2,Amazon India,womens casual top,2026-12-05 02:41:58,Polo,3.2,1,0,1,1,0,0,100,16,0,0,0,19,105,23
+RIEKA,600.,600.0,4.1,Amazon India,womens casual top,2026-12-05 02:41:58,RIEKA,4.1,1,0,1,1,0,0,5,1,0,0,0,19,108,5
+"Women's Peplum Top, Blue and White Striped, Cotton Blend, Puff Sleeves with Ruched Sweetheart Neckli",303,303.0,3.0,Amazon India,womens casual top,2026-12-05 02:41:58,Lee,3.0,1,0,1,1,0,0,100,15,0,1,0,19,76,67
+Women Maroon Floral Embroidered Rayon Tunic Top | Thread Work Round Neck 3/4 Sleeve Short Ethnic Top,599,599.0,4.1,Amazon India,womens casual top,2026-12-05 02:41:58,Lee,4.1,1,0,1,1,0,0,100,17,0,0,0,19,76,67
+Pinkmint,189,189.0,3.8,Amazon India,womens casual top,2026-12-05 02:41:58,Pinkmint,3.8,1,0,1,1,0,0,8,1,0,0,0,19,103,3
+BLACK BUDDY,289,289.0,3.5,Amazon India,womens casual top,2026-12-05 02:41:58,BLACK,3.5,1,0,1,1,0,0,11,2,0,0,0,19,14,2
+BLACK BUDDY,299,299.0,3.5,Amazon India,womens casual top,2026-12-05 02:41:58,BLACK,3.5,1,0,1,1,0,0,11,2,0,0,0,19,14,2
+Dream Beauty Fashion,214,214.0,4.0,Amazon India,womens casual top,2026-12-05 02:41:58,Dream,4.0,1,0,1,1,0,0,20,3,0,0,0,19,35,42
+Women Cotton Check Shirt Smart Fit Button Front Three Quarter Sleeve Breathable Work,299,299.0,3.4,Amazon India,womens casual top,2026-12-05 02:41:58,Lee,3.4,1,0,1,1,0,0,84,13,0,1,0,19,76,67
+RIEKA,657.,657.0,3.8,Amazon India,womens casual top,2026-12-05 02:41:58,RIEKA,3.8,1,0,1,1,0,0,5,1,0,0,0,19,108,5
+Bollyclues,304,304.0,3.7,Amazon India,womens casual top,2026-12-05 02:41:58,Bollyclues,3.7,1,0,1,1,0,0,10,1,0,0,0,19,23,1
+Dream Beauty Fashion,222,222.0,4.0,Amazon India,womens casual top,2026-12-05 02:41:58,Dream,4.0,1,0,1,1,0,0,20,3,0,0,0,19,35,42
+Dream Beauty Fashion,219,219.0,3.9,Amazon India,womens casual top,2026-12-05 02:41:58,Dream,3.9,1,0,1,1,0,0,20,3,0,0,0,19,35,42
+"Women’s Co-Ord Set | Solid Crop Top & Printed Midi Skirt | Casual, Party & | Green",419,419.0,4.1,Amazon India,womens casual top,2026-12-05 02:41:58,Women’s,4.1,1,0,1,1,0,0,82,17,0,0,0,19,143,2
+LITZO,429,429.0,3.6,Amazon India,womens casual top,2026-12-05 02:41:58,LITZO,3.6,1,0,1,1,0,0,5,1,0,0,0,19,74,2
+Women's Embroidered Kurti with Floral Design,439,439.0,3.7,Amazon India,womens kurti,2026-12-05 02:42:11,Women's,3.7,1,0,1,1,0,0,44,6,0,0,0,26,141,8
+GoSriKi,585,585.0,3.7,Amazon India,womens kurti,2026-12-05 02:42:11,GoSriKi,3.7,1,0,1,1,0,0,7,1,0,0,0,26,48,10
+KLOSIA,719,719.0,4.1,Amazon India,womens kurti,2026-12-05 02:42:11,KLOSIA,4.1,1,0,1,1,0,0,6,1,0,0,0,26,67,5
+KLOSIA,719,719.0,4.1,Amazon India,womens kurti,2026-12-05 02:42:11,KLOSIA,4.1,1,0,1,1,0,0,6,1,0,0,0,26,67,5
+FIRSTRAIN,360,360.0,3.8,Amazon India,womens kurti,2026-12-05 02:42:11,FIRSTRAIN,3.8,1,0,1,1,0,0,9,1,0,0,0,26,38,1
+New Cotton Leaf Printed Casual Straight Kurta for Women | Women Formal Kurti,276,276.0,3.9,Amazon India,womens kurti,2026-12-05 02:42:11,New,3.9,1,0,1,1,0,0,76,13,0,1,0,26,94,1
+GoSriKi,618,618.0,3.7,Amazon India,womens kurti,2026-12-05 02:42:11,GoSriKi,3.7,1,0,1,1,0,0,7,1,0,0,0,26,48,10
+ANNI DESIGNER,489,489.0,3.2,Amazon India,womens kurti,2026-12-05 02:42:11,ANNI,3.2,1,0,1,1,0,0,13,2,1,0,0,26,2,6
+GoSriKi,680,680.0,3.9,Amazon India,womens kurti,2026-12-05 02:42:11,GoSriKi,3.9,1,0,1,1,0,0,7,1,0,0,0,26,48,10
+ANNI DESIGNER,469,469.0,3.6,Amazon India,womens kurti,2026-12-05 02:42:11,ANNI,3.6,1,0,1,1,0,0,13,2,1,0,0,26,2,6
+Women's Embroidered Kurti with Floral Design,439,439.0,3.7,Amazon India,womens kurti,2026-12-05 02:42:11,Women's,3.7,1,0,1,1,0,0,44,6,0,0,0,26,141,8
+ANNI DESIGNER,469,469.0,3.7,Amazon India,womens kurti,2026-12-05 02:42:11,ANNI,3.7,1,0,1,1,0,0,13,2,1,0,0,26,2,6
+GoSriKi,651,651.0,3.7,Amazon India,womens kurti,2026-12-05 02:42:11,GoSriKi,3.7,1,0,1,1,0,0,7,1,0,0,0,26,48,10
+Nermosa,629,629.0,4.0,Amazon India,womens kurti,2026-12-05 02:42:11,Nermosa,4.0,1,0,1,1,0,0,7,1,0,0,0,26,93,5
+Amayra,852,852.0,4.2,Amazon India,womens kurti,2026-12-05 02:42:11,Amayra,4.2,1,0,1,1,0,0,6,1,0,0,0,26,11,2
+StyleScope,473,473.0,4.1,Amazon India,womens kurti,2026-12-05 02:42:11,StyleScope,4.1,1,0,1,1,0,0,10,1,0,0,0,26,118,2
+StyleScope,473,473.0,4.1,Amazon India,womens kurti,2026-12-05 02:42:11,StyleScope,4.1,1,0,1,1,0,0,10,1,0,0,0,26,118,2
+Women's Short Kurti for Women |Floral Printed Kurti | Full Sleeve Casual Kurti Top | Stylish Ethnic ,289,289.0,5.0,Amazon India,womens kurti,2026-12-05 02:42:11,Lee,5.0,1,0,1,1,0,0,100,17,0,0,0,26,76,67
+ANNI DESIGNER,455,455.0,3.9,Amazon India,womens kurti,2026-12-05 02:42:11,ANNI,3.9,1,0,1,1,0,0,13,2,1,0,0,26,2,6
+Pinkmint,179,179.0,3.8,Amazon India,womens kurti,2026-12-05 02:42:11,Pinkmint,3.8,1,0,1,1,0,0,8,1,0,0,0,26,103,3
+Yousafzai,499,499.0,3.8,Amazon India,womens kurti,2026-12-05 02:42:11,Yousafzai,3.8,1,0,1,1,0,0,9,1,0,0,0,26,147,1
+GoSriKi,525,525.0,3.8,Amazon India,womens kurti,2026-12-05 02:42:11,GoSriKi,3.8,1,0,1,1,0,0,7,1,0,0,0,26,48,10
+Rayon Bandhni Printed Long Kurti for Women | Square Neck Kurta | Straight Fit with Three-Quarter Sle,349,349.0,5.0,Amazon India,womens kurti,2026-12-05 02:42:11,Rayon,5.0,1,0,1,1,0,0,100,17,0,0,0,26,109,1
+Amazon Brand - Tavasya,429,429.0,3.9,Amazon India,womens kurti,2026-12-05 02:42:11,Amazon,3.9,1,0,1,1,0,0,22,4,0,0,0,26,12,19
+Pinkmint,189,189.0,3.8,Amazon India,womens kurti,2026-12-05 02:42:11,Pinkmint,3.8,1,0,1,1,0,0,8,1,0,0,0,26,103,3
+KLOSIA,719,719.0,4.1,Amazon India,womens dress,2026-12-05 02:42:24,KLOSIA,4.1,1,0,1,1,0,0,6,1,0,0,0,22,67,5
+GoSriKi,651,651.0,3.7,Amazon India,womens dress,2026-12-05 02:42:24,GoSriKi,3.7,1,0,1,1,0,0,7,1,0,0,0,22,48,10
+Amayra,852,852.0,4.2,Amazon India,womens dress,2026-12-05 02:42:24,Amayra,4.2,1,0,1,1,0,0,6,1,0,0,0,22,11,2
+KLOSIA,719,719.0,4.1,Amazon India,womens dress,2026-12-05 02:42:24,KLOSIA,4.1,1,0,1,1,0,0,6,1,0,0,0,22,67,5
+Shasmi,599,599.0,4.4,Amazon India,womens dress,2026-12-05 02:42:24,Shasmi,4.4,1,0,1,1,0,0,6,1,0,0,0,22,117,4
+Nermosa,719,719.0,4.2,Amazon India,womens dress,2026-12-05 02:42:24,Nermosa,4.2,1,0,1,1,0,0,7,1,0,0,0,22,93,5
+Nermosa,719,719.0,3.9,Amazon India,womens dress,2026-12-05 02:42:24,Nermosa,3.9,1,0,1,1,0,0,7,1,0,0,0,22,93,5
+GoSriKi,585,585.0,3.7,Amazon India,womens dress,2026-12-05 02:42:24,GoSriKi,3.7,1,0,1,1,0,0,7,1,0,0,0,22,48,10
+KLOSIA,719,719.0,3.9,Amazon India,womens dress,2026-12-05 02:42:24,KLOSIA,3.9,1,0,1,1,0,0,6,1,0,0,0,22,67,5
+Shasmi,549,549.0,4.4,Amazon India,womens dress,2026-12-05 02:42:24,Shasmi,4.4,1,0,1,1,0,0,6,1,0,0,0,22,117,4
+Women's Traditional Yellow V-Neck Embroidered Straight Kurta Set With Contrast Red dupatta set For W,499,499.0,4.0,Amazon India,womens dress,2026-12-05 02:42:24,Women's,4.0,1,0,1,1,0,0,100,15,0,0,0,22,141,8
+LOUIS LUXE,500,500.0,3.6,Amazon India,womens dress,2026-12-05 02:42:24,LOUIS,3.6,1,0,1,1,0,0,10,2,0,0,0,22,75,1
+ANNI DESIGNER,480,480.0,3.9,Amazon India,womens dress,2026-12-05 02:42:24,ANNI,3.9,1,0,1,1,0,0,13,2,1,0,0,22,2,6
+Nermosa,719,719.0,3.9,Amazon India,womens dress,2026-12-05 02:42:24,Nermosa,3.9,1,0,1,1,0,0,7,1,0,0,0,22,93,5
+GoSriKi,680,680.0,3.9,Amazon India,womens dress,2026-12-05 02:42:24,GoSriKi,3.9,1,0,1,1,0,0,7,1,0,0,0,22,48,10
+GRECIILOOKS,599,599.0,4.0,Amazon India,womens dress,2026-12-05 02:42:24,GRECIILOOKS,4.0,1,0,1,1,0,0,11,1,0,0,0,22,47,4
+Nermosa,719,719.0,4.1,Amazon India,womens dress,2026-12-05 02:42:24,Nermosa,4.1,1,0,1,1,0,0,7,1,0,0,0,22,93,5
+GoSriKi,719,719.0,3.1,Amazon India,womens dress,2026-12-05 02:42:24,GoSriKi,3.1,1,0,1,1,0,0,7,1,0,0,0,22,48,10
+Shasmi,549,549.0,4.4,Amazon India,womens dress,2026-12-05 02:42:24,Shasmi,4.4,1,0,1,1,0,0,6,1,0,0,0,22,117,4
+KZULLY,369,369.0,4.2,Amazon India,womens dress,2026-12-05 02:42:24,KZULLY,4.2,1,0,1,1,0,0,6,1,0,0,0,22,69,1
+Yashika,939,939.0,3.7,Amazon India,womens dress,2026-12-05 02:42:24,Yashika,3.7,1,0,1,1,0,0,7,1,0,0,0,22,146,1
+Leriya Fashion,473,473.0,3.8,Amazon India,womens dress,2026-12-05 02:42:24,Leriya,3.8,1,0,1,1,0,0,14,2,0,0,0,22,77,7
+ANNI DESIGNER,672,672.0,4.1,Amazon India,womens dress,2026-12-05 02:42:24,ANNI,4.1,1,0,1,1,0,0,13,2,1,0,0,22,2,6
+Shasmi,639,639.0,3.7,Amazon India,womens dress,2026-12-05 02:42:24,Shasmi,3.7,1,0,1,1,0,0,6,1,0,0,0,22,117,4
+GoSriKi,755,755.0,3.8,Amazon India,womens dress,2026-12-05 02:42:24,GoSriKi,3.8,1,0,1,1,0,0,7,1,0,0,0,22,48,10
