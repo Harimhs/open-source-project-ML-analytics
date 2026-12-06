@@ -1,18 +1,5 @@
 [
   {
-    "timestamp": "2026-10-21T23:35:39.826452",
-    "total_products": 25,
-    "avg_price": 420.76,
-    "price_std": 168.64664242136575,
-    "categories": 1,
-    "brands": 16,
-    "model_name": "Random Forest (Small)",
-    "drift_detected": true,
-    "alerts": [
-      "\u26a0\ufe0f Product count changed by 66.7%"
-    ]
-  },
-  {
     "timestamp": "2026-10-24T22:44:05.286826",
     "total_products": 75,
     "avg_price": 394.81333333333333,
@@ -394,6 +381,19 @@
     "alerts": [
       "\u26a0\ufe0f Average price changed by 23.3%",
       "\u26a0\ufe0f Product count changed by 3180.0%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-06T01:54:51.983158",
+    "total_products": 50,
+    "avg_price": 538.88,
+    "price_std": 244.20697477879753,
+    "categories": 2,
+    "brands": 22,
+    "model_name": "Random Forest (Small)",
+    "drift_detected": true,
+    "alerts": [
+      "\u26a0\ufe0f Product count changed by 93.9%"
     ]
   }
 ]
