@@ -1,19 +1,5 @@
 [
   {
-    "timestamp": "2026-10-27T23:58:58.677959",
-    "total_products": 25,
-    "avg_price": 582.0,
-    "price_std": 253.67810968495752,
-    "categories": 1,
-    "brands": 14,
-    "model_name": "Random Forest (Small)",
-    "drift_detected": true,
-    "alerts": [
-      "\u26a0\ufe0f Average price changed by 46.2%",
-      "\u26a0\ufe0f Product count changed by 50.0%"
-    ]
-  },
-  {
     "timestamp": "2026-10-29T00:17:32.806603",
     "total_products": 25,
     "avg_price": 385.6,
@@ -395,6 +381,19 @@
     "drift_detected": true,
     "alerts": [
       "\u26a0\ufe0f Product count changed by 96.0%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-10T09:01:50.198398",
+    "total_products": 50,
+    "avg_price": 424.34,
+    "price_std": 180.42903630751107,
+    "categories": 2,
+    "brands": 31,
+    "model_name": "Ridge (L2)",
+    "drift_detected": true,
+    "alerts": [
+      "\u26a0\ufe0f Product count changed by 100.0%"
     ]
   }
 ]
