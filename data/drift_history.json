@@ -1,18 +1,5 @@
 [
   {
-    "timestamp": "2026-10-29T00:17:32.806603",
-    "total_products": 25,
-    "avg_price": 385.6,
-    "price_std": 152.77134329884427,
-    "categories": 1,
-    "brands": 11,
-    "model_name": "Ridge (L2)",
-    "drift_detected": true,
-    "alerts": [
-      "\u26a0\ufe0f Average price changed by 33.7%"
-    ]
-  },
-  {
     "timestamp": "2026-10-31T00:01:18.079447",
     "total_products": 50,
     "avg_price": 425.84,
@@ -394,6 +381,20 @@
     "drift_detected": true,
     "alerts": [
       "\u26a0\ufe0f Product count changed by 100.0%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-11T10:35:03.827193",
+    "total_products": 24,
+    "avg_price": 669.9583333333334,
+    "price_std": 230.79531288411246,
+    "categories": 1,
+    "brands": 14,
+    "model_name": "Linear Regression",
+    "drift_detected": true,
+    "alerts": [
+      "\u26a0\ufe0f Average price changed by 57.9%",
+      "\u26a0\ufe0f Product count changed by 52.0%"
     ]
   }
 ]
