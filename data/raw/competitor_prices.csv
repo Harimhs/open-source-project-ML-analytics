@@ -1,25 +1,76 @@
 product_name,price_raw,price,rating,source,category,scraped_at
-Allen Solly,623,623.0,4.1,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Lymio,469,469.0,3.6,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Lymio,769,769.0,3.6,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Louis Philippe,750,750.0,4.0,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Van Heusen,"1,049",1049.0,4.1,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Louis Philippe,533,533.0,4.0,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Men T-Shirt | Cotton Casual T Shirt for Men (T-52-53),513,513.0,4.5,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-AUSK,298,298.0,3.4,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Symbol Premium,999,999.0,3.8,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-NOBERO,549,549.0,3.9,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Peter England,946,946.0,4.0,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-London Hills,374,374.0,3.9,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Allen Solly,810,810.0,4.1,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Van Heusen,"1,059",1059.0,4.5,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-GRECIILOOKS,599,599.0,3.8,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Levi's,389,389.0,4.0,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Lymio,529,529.0,3.5,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Peter England,720,720.0,4.0,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Van Heusen,443,443.0,4.0,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Men’s Polo T-Shirt with Contrast Collar | Premium Slim Fit Half Sleeve Casual Polo Tee,449,449.0,3.6,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Peter England,659,659.0,4.0,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Peter England,752,752.0,4.0,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Allen Solly,719,719.0,4.1,Amazon India,mens premium tshirt,2026-12-11 10:33:07
-Jockey,"1,079",1079.0,4.1,Amazon India,mens premium tshirt,2026-12-11 10:33:07
+Levi's,395,395.0,4.0,Amazon India,mens white tshirt,2026-12-16 09:19:05
+London Hills,234,234.0,3.7,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Lymio,439,439.0,3.3,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Max,199,199.0,4.0,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Jockey,579,579.0,4.2,Amazon India,mens white tshirt,2026-12-16 09:19:05
+INKKR,261,261.0,3.4,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Peter England,479,479.0,4.0,Amazon India,mens white tshirt,2026-12-16 09:19:05
+AUSK,347,347.0,3.1,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Boldfit,299,299.0,4.0,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Leriya Fashion,434,434.0,3.8,Amazon India,mens white tshirt,2026-12-16 09:19:05
+O3e,365,365.0,4.3,Amazon India,mens white tshirt,2026-12-16 09:19:05
+London Hills,280,280.0,3.8,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Lux Cozi,364,364.0,3.8,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Peter England,419,419.0,4.0,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Van Heusen,681,681.0,4.0,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Van Heusen,479,479.0,4.0,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Lux Cozi,403,403.0,3.9,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Imsa Moda,295,295.0,3.9,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Veirdo,389,389.0,3.8,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Boldfit,399,399.0,4.2,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Amazon Brand - Symbol,349,349.0,4.0,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Peter England,946,946.0,4.0,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Amazon Brand - Symbol,399,399.0,3.9,Amazon India,mens white tshirt,2026-12-16 09:19:05
+XYXX,386,386.0,3.9,Amazon India,mens white tshirt,2026-12-16 09:19:05
+Jockey,579,579.0,4.2,Amazon India,mens white tshirt,2026-12-16 09:19:05
+AUSK,297,297.0,3.7,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+London Hills,657,657.0,4.0,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+MIKRAM,199,199.0,3.6,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+Jawdrobe,345.,345.0,3.9,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+JUNEBERRY,449,449.0,4.2,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+JUNEBERRY,"1,099",1099.0,4.2,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+SHAIRA FASHION,299,299.0,3.8,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+Women's Oversized Varsity Graphic T-Shirt | Brown V-Neck Half Sleeve Loose Fit Athletic Jersey Top f,224,224.0,3.7,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+MIKRAM,199,199.0,3.6,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+Cotton Blend Oversized Printed T-Shirts Combo for Women & Girls,396.,396.0,4.2,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+London Hills,275,275.0,4.0,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+KSHS,380,380.0,4.0,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+AUSK,298,298.0,3.7,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+The Souled Store,285,285.0,4.3,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+London Hills,653,653.0,4.0,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+LEOTUDE,349,349.0,4.1,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+TQH,273,273.0,3.8,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+Women's Oversized Printed Cotton T-Shirt | Bio Washed Soft Cotton | Relaxed Fit | Round Neck | Half ,399,399.0,3.8,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+Preneum,379,379.0,4.5,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+LEOTUDE,599,599.0,3.9,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+BLACKSTEP,348,348.0,4.0,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+London Hills,371,371.0,3.9,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+TQH,273,273.0,3.8,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+AUSK,610,610.0,3.7,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+LEOTUDE,360,360.0,3.8,Amazon India,womens oversized tshirt,2026-12-16 09:20:00
+MIKRAM,199,199.0,3.6,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Women's Oversized Printed Cotton T-Shirt | Bio Washed Soft Cotton | Relaxed Fit | Round Neck | Half ,399,399.0,3.8,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+London Hills,998,998.0,4.0,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+CLASSIC TEES,299,299.0,3.9,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Sleepynuts,999,999.0,4.0,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Women's Cotton T-Shirt | Over Sized Fit Half Sleeve | 100% Cotton Women T Shirt | Aesthetic Summer W,269,269.0,3.7,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Max,169,169.0,3.8,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+London Hills,411,411.0,3.8,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+TQH,273,273.0,3.8,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Fabricorn,382.,382.0,4.0,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+London Hills,655,655.0,4.0,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Max,209,209.0,4.2,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+JUNEBERRY,449,449.0,4.2,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Max,209,209.0,4.1,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Sleepynuts,999,999.0,4.0,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Jockey,579,579.0,4.2,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Amazon Brand - Symbol,629,629.0,4.1,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+AUSK,330,330.0,3.8,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Max,199,199.0,3.9,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Jawdrobe,345.,345.0,3.9,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+AUSK,297,297.0,3.7,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Women’s Slim Fit Graphic Printed T-Shirt | Soft 100% Cotton Fabric | Round Neck Half Sleeve Casual T,474,474.0,4.0,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Fabricorn,979,979.0,4.1,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Amazon Brand - Symbol,479,479.0,4.0,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
+Women's Cotton T-Shirt | Over Sized Fit Half Sleeve | 100% Cotton Women T Shirt,379,379.0,3.8,Amazon India,womens cotton tshirt,2026-12-16 09:20:17
